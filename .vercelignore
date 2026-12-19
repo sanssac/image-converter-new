@@ -1,0 +1,14 @@
+tests/
+node_modules/
+__pycache__/
+.pytest_cache/
+playwright-report/
+test-results/
+scratch/
+scripts/
+data/
+.git/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

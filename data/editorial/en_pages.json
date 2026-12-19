@@ -1,0 +1,601 @@
+{
+  "about": {
+    "title": "About Us | Image Converter — Built for Privacy",
+    "desc": "Learn about Image Converter — a free, browser-based tool built to convert your images privately. No uploads. No servers. Just fast, secure conversion.",
+    "keywords": "",
+    "og_title": "About Us | Image Converter — Built for Privacy",
+    "schemas": [],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>About Image Converter</h1>\n        <p>Image Converter was built out of a simple frustration: <strong>why do online tools force you to upload your private photos to unknown servers?</strong> Every time you use a cloud-based image converter, your file travels across the internet, gets stored temporarily on someone else's machine, and is processed by code you can't inspect.</p>\n        <p>We built a better way. By leveraging the raw power of the <strong>HTML5 Canvas API</strong> and modern browser technology, Image Converter performs all conversions entirely inside your own browser. Your photos never leave your device. Not even for a millisecond.</p>\n        <h2>What We Believe</h2>\n        <p>Privacy is a right, not a premium feature. We built this tool to be 100% free, with no paywalls, no file size limits, no watermarks, and no account required. Convert as many images as you need — your data stays yours.</p>\n        <h2>How It Works</h2>\n        <p>When you drop an image into our converter, here's what actually happens:</p>\n        <ul>\n          <li>Your file is read locally by your browser's File API</li>\n          <li>It's drawn onto an invisible HTML5 Canvas element</li>\n          <li>The Canvas serializes it to your chosen format using <code>canvas.toBlob()</code></li>\n          <li>The result is offered back to you as an instant download</li>\n        </ul>\n        <p>No network request is ever made with your image data. The entire pipeline runs on your device's own graphics hardware — which is why it's also much faster than uploading to a server and waiting.</p>\n        <h2>Supported Formats</h2>\n        <p>We support conversion between <strong>JPG, PNG, WebP, and HEIC</strong> — covering the most common formats used by phones, cameras, and web browsers today. HEIC files (the default format from iPhone cameras) are decoded using the open-source <code>heic2any</code> library, running entirely locally.</p>\n        <h2>Open &amp; Transparent</h2>\n        <p>This tool is built with <strong>Vanilla HTML, CSS, and JavaScript</strong> — no frameworks, no black boxes. It works offline after your first visit thanks to a Service Worker that caches the app locally. It's designed to be fast, lightweight, and inspectable.</p>\n      </article>\n      <section class=\"related-tools glass-panel\">\n        <h3>Start Converting</h3>\n        <a href=\"/\">Convert Any Image</a>\n        <a href=\"/jpg-to-png\">JPG to PNG</a>\n        <a href=\"/compress-image\">Compress Images</a>\n        <a href=\"/blog\">Read Our Blog</a>\n      </section>"
+  },
+  "contact": {
+    "title": "Contact Us | Image Converter Support",
+    "desc": "Get in touch with the Image Converter team. Report bugs, ask questions, or reach out about partnerships and integrations.",
+    "keywords": "",
+    "og_title": "Contact Us | Image Converter Support",
+    "schemas": [],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>Contact &amp; Support</h1>\n        <p>Have a question, found a bug, or want to talk business? We're a small team and we read every message. Reach out through any of the channels below.</p>\n        <div class=\"contact-grid\">\n          <div class=\"contact-card\">\n            <div class=\"contact-card-icon\">🐛</div>\n            <h2>Bug Reports</h2>\n            <p>If a specific file type isn't converting correctly or you're seeing an error, let us know. Include the file format and browser you're using.</p>\n            <a href=\"mailto:support@imglabconverter.com\">support@imglabconverter.com</a>\n          </div>\n          <div class=\"contact-card\">\n            <div class=\"contact-card-icon\">💼</div>\n            <h2>Business &amp; Partnerships</h2>\n            <p>Interested in sponsorship, AdSense partnerships, or white-label licensing of our converter engine? Let's talk.</p>\n            <a href=\"mailto:business@imglabconverter.com\">business@imglabconverter.com</a>\n          </div>\n          <div class=\"contact-card\">\n            <div class=\"contact-card-icon\">💡</div>\n            <h2>Feature Requests</h2>\n            <p>Want support for a new format like AVIF or TIFF? Have an idea for a new tool? We prioritize features based on user demand.</p>\n            <a href=\"mailto:support@imglabconverter.com\">Send a request</a>\n          </div>\n          <div class=\"contact-card\">\n            <div class=\"contact-card-icon\">📖</div>\n            <h2>General Questions</h2>\n            <p>Not sure how something works? Check our <a href=\"/blog\">Blog</a> or <a href=\"/about\">About</a> page first — many common questions are answered there.</p>\n          </div>\n        </div>\n        <h2>Before You Contact Us</h2>\n        <p>Since Image Converter is 100% client-side, <strong>we never have access to your files</strong>. If a conversion fails, the issue is always on the browser side. Here are the most common fixes:</p>\n        <ul>\n          <li><strong>HEIC not converting?</strong> Make sure the <code>heic2any</code> library has fully loaded (wait 2–3 seconds after page load on slow connections).</li>\n          <li><strong>Image looks wrong?</strong> Try a hard refresh — <kbd>Ctrl + Shift + R</kbd> — to clear any cached version of the app.</li>\n          <li><strong>Download not starting?</strong> Check that your browser isn't blocking automatic downloads from this domain.</li>\n        </ul>\n      </article>"
+  },
+  "privacy-policy": {
+    "title": "Privacy Policy | Image Lab Converter",
+    "desc": "Our privacy policy explains how Image Converter processes files 100% locally in your browser with zero server uploads.",
+    "keywords": "",
+    "og_title": "Privacy Policy | Image Lab Converter",
+    "schemas": [],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>Privacy Policy</h1>\n        <p><strong>Last Updated: November 2026</strong></p>\n        <h2>1. Client-Side Processing</h2>\n        <p>This image converter functions entirely inside your local browser instance. We do not upload your images to our servers. Because no data leaves your mobile device or computer, there is absolute zero risk of file leakage.</p>\n        <h2>2. Analytics, Cookies, and Advertising</h2>\n        <p>We use privacy-friendly, cookieless Vercel Web Analytics to monitor aggregate performance and page traffic. We also use Google AdSense, which may use cookies or device identifiers to serve relevant ads based on your consent preferences.</p>\n        <h2>3. Data Retention</h2>\n        <p>Since nothing is uploaded, we retain zero files. Period.</p>\n      </article>"
+  },
+  "terms": {
+    "title": "Terms of Service | Image Lab Converter",
+    "desc": "Review the terms of service for Image Converter, the free, secure, and client-side web image utility.",
+    "keywords": "",
+    "og_title": "Terms of Service | Image Lab Converter",
+    "schemas": [],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>Terms of Service</h1>\n        <h2>Usage Rights</h2>\n        <p>You may use this tool indefinitely, for free, for unlimited conversions. You are strictly forbidden from hitting the URL endpoints artificially (e.g., via headless bot-nets) to scrape or bypass AD units.</p>\n        <h2>Limitation of Liability</h2>\n        <p>This software is provided \"as is\". We are not responsible if browser-side conversions corrupt specific color-profiles from critical documents prior to printing.</p>\n      </article>"
+  },
+  "blog": {
+    "title": "Blog | Image Converter Tips & Tutorials",
+    "desc": "Explore image conversion tutorials, format comparisons, compression techniques, and web performance optimization tips.",
+    "keywords": "",
+    "og_title": "Blog | Image Converter Tips & Tutorials",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>Latest Articles</h1>\n        <p>Tips, tutorials, and deep-dives into image compression formats, browser optimization, and maximizing quality for your website.</p>\n        <div class=\"blog-grid\">\n           <a href=\"/blog/how-to-compress-jpg-to-100kb\" class=\"blog-card glass-panel\">\n              <span>Tutorial</span>\n              <h2>How to Compress JPG to 100KB Online Free</h2>\n              <p>A step-by-step guide to compressing JPEG files under 100KB locally for secure applications.</p>\n           </a>\n           <a href=\"/blog/how-to-compress-png-to-50kb\" class=\"blog-card glass-panel\">\n              <span>Optimization</span>\n              <h2>How to Compress PNG to 50KB Without Losing Quality</h2>\n              <p>Learn how to resize and compress transparent PNG files under 50KB for signature uploads.</p>\n           </a>\n           <a href=\"/blog/how-to-resize-passport-photo-online\" class=\"blog-card glass-panel\">\n              <span>Tutorial</span>\n              <h2>How to Resize Passport Photo to 20KB/50KB/100KB</h2>\n              <p>Prepare crops and compress passport photos to strict size guidelines safely.</p>\n           </a>\n           <a href=\"/blog/how-to-reduce-image-size-for-government-forms\" class=\"blog-card glass-panel\">\n              <span>Applications</span>\n              <h2>How to Reduce Image Size for Government Forms</h2>\n              <p>Format photo and signature attachments for SSC, UPSC and passport portals offline.</p>\n           </a>\n\n           <a href=\"/blog/webp-vs-jpeg-which-is-better\" class=\"blog-card glass-panel\">\n              <span>Deep Dive</span>\n              <h2>WebP vs JPEG: Which Image Format is Better for Your Website?</h2>\n              <p>Learn the technical differences, compression benefits, and why WebP is the superior format for SEO and page speed.</p>\n           </a>\n           <a href=\"/blog/why-image-compression-improves-seo\" class=\"blog-card glass-panel\">\n              <span>Optimization</span>\n              <h2>Why Image Compression is Critical for SEO and Core Web Vitals</h2>\n              <p>Learn how aggressive image compression impacts your Largest Contentful Paint (LCP) and boosts Google rankings.</p>\n           </a>\n           <a href=\"/blog/how-to-convert-jpg-to-png\" class=\"blog-card glass-panel\">\n              <span>Tutorial</span>\n              <h2>How to Convert JPG to PNG Online</h2>\n              <p>Step-by-step guide on securely generating transparent PNG files effortlessly.</p>\n           </a>\n           <a href=\"/blog/best-image-formats-explained\" class=\"blog-card glass-panel\">\n              <span>Deep Dive</span>\n              <h2>Best Image Formats Explained (JPG vs PNG vs WEBP)</h2>\n              <p>Which format should you really be using for your workflow in 2026?</p>\n           </a>\n           <a href=\"/blog/reduce-image-size\" class=\"blog-card glass-panel\">\n              <span>Optimization</span>\n              <h2>Reduce Image Size Without Losing Quality</h2>\n              <p>The technical sorcery behind how client-side compression reduces bloat up to 80% with no visual loss.</p>\n           </a>\n        </div>\n      </article>"
+  },
+  "blog/best-image-formats-explained": {
+    "title": "Best Image Formats Explained | JPG vs PNG vs WEBP",
+    "desc": "Discover the best image formats for web design in 2026. Differences between WEBP, PNG, and JPG explained simply.",
+    "keywords": "",
+    "og_title": "Best Image Formats Explained | JPG vs PNG vs WEBP",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Best Image Formats Explained",
+        "description": "Discover the best image formats for web design in 2026. Differences between WEBP, PNG, and JPG explained simply.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/best-image-formats-explained",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/best-image-formats-explained"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Best Image Formats Explained",
+            "item": "https://www.imglabconverter.com/blog/best-image-formats-explained"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>Best Image Formats Explained</h1>\n        <p>With so many options out there, understanding which format to export your assets in can be incredibly confusing.</p>\n        <h2>1. The Workhorse: JPEG (JPG)</h2>\n        <p>The standard. The king. JPEGs utilize mathematical grid quantization to literally throw away data your eye supposedly can't see, making the file incredibly small. <strong>Use this for:</strong> Complex photography, hero images with millions of colors.</p>\n        <h2>2. The Clear Choice: PNG</h2>\n        <p>PNGs are lossless, meaning every single pixel is retained perfectly. Crucially, they also allow an \"alpha channel\" which produces background transparency. <strong>Use this for:</strong> Logos, transparent icons, flat-colored illustrations.</p>\n        <h2>3. The Modern Titan: WebP</h2>\n        <p>Developed by Google, WebP essentially does the job of both JPG and PNG, but ~30% smaller. It supports transparency and both lossy/lossless algorithms. <strong>Use this for:</strong> Most modern web assets—just be aware a tiny fraction of ancient browsers (like outdated Safari versions) might fail to render it.</p>\n            <h2>Quick Format Comparison Guide</h2>\n      <p>Choosing the right image format saves bandwidth, preserves sharpness, and prevents upload rejections. Use this practical cheat sheet whenever you export or convert an asset:</p>\n      <ul>\n        <li><strong>JPG / JPEG:</strong> Best for camera photos, portraits, product photography, and online form uploads. Small file sizes with universal support, though it does not support transparency.</li>\n        <li><strong>PNG:</strong> Best for logos, screenshots, UI icons, and transparent cutouts. Lossless compression preserves sharp edges and text, at the cost of larger photo file sizes.</li>\n        <li><strong>WebP:</strong> Best for modern websites and blogs. Typically 25–35% smaller than JPG at comparable quality while also supporting transparency.</li>\n        <li><strong>AVIF:</strong> Best for cutting-edge web performance where smallest possible byte size matters most, though older desktop apps may require converting back to JPG or PNG.</li>\n        <li><strong>SVG:</strong> Best for resolution-independent vector logos and diagrams that must scale sharply to any screen size.</li>\n      </ul>\n      <h2>Rule of Thumb for Everyday Workflows</h2>\n      <p>Publish in <strong>WebP</strong> for your website, store source graphics with transparency as <strong>PNG</strong>, share photos and form uploads as <strong>JPG</strong>, and convert legacy or next-gen files locally whenever a platform rejects your extension. You can handle every one of these conversions privately inside your browser on <a href=\"/\">Image Lab Converter</a>.</p>\n    </article>"
+  },
+  "blog/how-to-compress-jpg-to-100kb": {
+    "title": "How to Compress JPG to 100KB Online Free | No Upload Required",
+    "desc": "A step-by-step tutorial on reducing JPEG images to exactly under 100KB locally in your web browser. Safely compress passport photos and online applications.",
+    "keywords": "",
+    "og_title": "How to Compress JPG to 100KB Online Free | No Upload Required",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to Compress JPG to 100KB Online Free",
+        "description": "A step-by-step tutorial on reducing JPEG images to exactly under 100KB locally in your web browser. Safely compress passport photos and online applications.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/how-to-compress-jpg-to-100kb",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/how-to-compress-jpg-to-100kb"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to Compress JPG to 100KB Online Free",
+            "item": "https://www.imglabconverter.com/blog/how-to-compress-jpg-to-100kb"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>How to Compress JPG to 100KB Online Free</h1>\n        <p>Many online submission portals limit your image uploads to strictly under 100KB. This is typical for passport applications, government examinations, and corporate job forms. While there are dozens of compression websites online, most force you to upload your sensitive photos to their cloud servers.</p>\n        \n        <p>Here is a simple, secure tutorial on how to compress your JPG photos under 100KB offline, right on your machine, using our 100% private <strong>jpg size reducer</strong>.</p>\n        \n        <h2>Step 1: Navigate to the 100KB Compressor</h2>\n        <p>Go to our specialized <a href=\"/compress-image-to-100kb\">Compress Image to 100KB</a> tool or our <a href=\"/compress-jpg-to-100kb\">Compress JPG to 100KB</a> locking page. This pre-configures the compression algorithms to automatically stay under the 100KB limit.</p>\n        \n        <h2>Step 2: Drag and Drop Your Photos</h2>\n        <p>Drag your bloated JPG/JPEG photos into the drag-and-drop box, or click the select button to select files from your mobile phone camera roll or computer hard drive.</p>\n        \n        <h2>Step 3: Execute Local Processing</h2>\n        <p>Click the <strong>Compress Images</strong> button. Under the hood, HTML5 canvas scaling and binary optimization algorithms will calculate the highest quality ratio that fits within 100KB. This requires zero cloud uploads and works instantly.</p>\n        \n        <h2>Step 4: Download Your File</h2>\n        <p>Click <strong>Download Compressed</strong> to save your lightweight JPG directly to your download directory, ready to be uploaded to your registration form!</p>\n      </article>"
+  },
+  "blog/how-to-compress-png-to-50kb": {
+    "title": "How to Compress PNG to 50KB Without Losing Quality Online",
+    "desc": "Learn how to compress PNG images to under 50KB using client-side canvas quantization. Perfect for digital signatures and transparent logos.",
+    "keywords": "",
+    "og_title": "How to Compress PNG to 50KB Without Losing Quality Online",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to Compress PNG to 50KB Without Losing Quality",
+        "description": "Learn how to compress PNG images to under 50KB using client-side canvas quantization. Perfect for digital signatures and transparent logos.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/how-to-compress-png-to-50kb",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/how-to-compress-png-to-50kb"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to Compress PNG to 50KB Without Losing Quality",
+            "item": "https://www.imglabconverter.com/blog/how-to-compress-png-to-50kb"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>How to Compress PNG to 50KB Without Losing Quality</h1>\n        <p>PNG format files are lossless, meaning they contain high details and transparency metadata. The trade-off is their size: a simple digital signature crop can easily weigh 500KB, making it fail strict 50KB submission limits. To compress a PNG under 50KB without making it look pixelated or losing transparency, specialized color quantization is required.</p>\n        \n        <h2>The HTML5 Local Quantization Solution</h2>\n        <p>Instead of converting your PNG to a blurry JPG, you can use canvas quantization. Our tool handles this directly on the client side:</p>\n        \n        <h2>Step 1: Open the 50KB Compressor</h2>\n        <p>Navigate to our specialized <a href=\"/compress-image-to-50kb\">Compress Image to 50KB</a> page. The page comes pre-configured with a 50KB threshold limitation.</p>\n        \n        <h2>Step 2: Add Your PNG Signature or Image</h2>\n        <p>Select your signature file. If your browser supports it, it will render a high-quality local thumb review instantly.</p>\n        \n        <h2>Step 3: Auto-Scale Optimization</h2>\n        <p>Our client-side code will look at the PNG file dimensions. To hit 50KB, it will scale dimensions down iteratively while preserving transparency values. Click compress, and within milliseconds, a optimized PNG will be generated.</p>\n        \n        <h2>Step 4: Download Your Upload-Ready File</h2>\n        <p>Save the transparent, lightweight PNG to your phone or desktop, fully compliant with SSC, bank portal, or application specifications.</p>\n      </article>"
+  },
+  "blog/how-to-convert-jpg-to-png": {
+    "title": "How to Convert JPG to PNG Online | Image Lab Converter",
+    "desc": "Learn the step-by-step process of instantly converting your JPG/JPEG files to PNG format for higher quality retention and transparency support.",
+    "keywords": "",
+    "og_title": "How to Convert JPG to PNG Online | Image Lab Converter",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to Convert JPG to PNG Online",
+        "description": "Learn the step-by-step process of instantly converting your JPG/JPEG files to PNG format for higher quality retention and transparency support.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/how-to-convert-jpg-to-png",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/how-to-convert-jpg-to-png"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to Convert JPG to PNG Online",
+            "item": "https://www.imglabconverter.com/blog/how-to-convert-jpg-to-png"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>How to Convert JPG to PNG Online</h1>\n        <p>Converting the world's most popular lossy file format—JPG—into the most popular lossless web format—PNG—is something nearly every graphic designer has had to do.</p>\n        <h2>Step 1: Choose the Right Tool</h2>\n        <p>Many available tools send your images up to a cloud server to run <code>ImageMagick</code> or <code>FFmpeg</code>. This poses significant privacy risks if the photos contain sensitive information. Instead, we highly recommend utilizing a client-side tool (like the one hosted on our <a href=\"/\">homepage</a>) which executes the conversion via your browser's native <code>&lt;canvas&gt;</code> API, meaning the image never actually transmits over the internet.</p>\n        <h2>Step 2: Drag and Drop</h2>\n        <p>Locate the target JPG. Modern web APIs allow for seamless drag-and-drop mechanisms directly onto the web pane. If you have several files, ensure your converter supports batch serialization so that you don't have to manually execute them one by one.</p>\n        <h2>Step 3: Await Output Packaging</h2>\n        <p>If converting many files, expect a <code>ZIP</code> file extraction from your browser. PNG files natively carry larger file footprints than JPGs due to their lossless configuration and Deflate compression methodology. Be prepared to allocate slightly more disk space than the originals took up!</p>\n            <h2>Does Converting JPG to PNG Improve Quality?</h2>\n      <p>This is a common myth worth clearing up: converting a compressed JPG to PNG will <strong>not</strong> restore detail that was already lost during JPEG compression. However, saving future edits as PNG stops any <em>additional</em> generation loss from happening every time you re-save the file.</p>\n      <h2>When You Should Convert JPG to PNG</h2>\n      <ul>\n        <li><strong>Preparing overlays and cutouts:</strong> Once a JPG is converted to PNG, design tools let you erase backgrounds and save clean alpha transparency.</li>\n        <li><strong>Adding crisp text or annotations:</strong> PNG prevents fuzzy ringing artifacts around sharp letters, arrows, and UI highlights.</li>\n        <li><strong>Meeting strict upload requirements:</strong> Some print workflows, app stores, and design templates require <code>.png</code> files exclusively.</li>\n      </ul>\n      <p>Ready to convert? Drop your files into our <a href=\"/jpg-to-png\">free JPG to PNG converter</a> to process everything locally with zero server uploads.</p>\n    </article>"
+  },
+  "blog/how-to-reduce-image-size-for-government-forms": {
+    "title": "Reduce Image Size for Govt Forms (UPSC, SSC, Passport)",
+    "desc": "Prepare your photo and signature uploads for strict government application portals (UPSC, SSC, and others) by compressing files to under 20KB and 50KB locally.",
+    "keywords": "",
+    "og_title": "How to Reduce Image Size for Government Forms (UPSC, SSC, Passport)",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to Reduce Image Size for Government Forms (UPSC, SSC, Passport)",
+        "description": "Prepare your photo and signature uploads for strict government application portals (UPSC, SSC, and others) by compressing files to under 20KB and 50KB locally.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/how-to-reduce-image-size-for-government-forms",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/how-to-reduce-image-size-for-government-forms"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to Reduce Image Size for Government Forms (UPSC, SSC, Passport)",
+            "item": "https://www.imglabconverter.com/blog/how-to-reduce-image-size-for-government-forms"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>How to Reduce Image Size for Government Forms (UPSC, SSC, Passport)</h1>\n        <p>Online government application portals in India (such as UPSC, SSC, IBPS, and state-level registration forms) have notoriously strict requirements for uploaded attachments. Typically, candidate photos must be between 20KB and 50KB, while candidate signatures must be between 10KB and 20KB. Uploading larger files throws an immediate upload error.</p>\n        \n        <h2>UPSC &amp; SSC Photo and Signature Guidelines</h2>\n        <p>Follow this checklist to format your files perfectly in under 2 minutes:</p>\n        \n        <h2>Candidate Signature (10KB - 20KB)</h2>\n        <p>Sign on plain white paper with a black ink pen, take a clear photo, crop out excess background space, and use our <a href=\"/compress-image-to-20kb\">Compress Image to 20KB</a> or <a href=\"/compress-image-to-10kb\">Compress Image to 10KB</a> tools. This ensures the signature file remains legible and falls safely within the limit.</p>\n        \n        <h2>Candidate Photo (20KB - 50KB)</h2>\n        <p>Stand against a light/white background, take a passport-style headshot, and use our <a href=\"/compress-image-to-50kb\">Compress Image to 50KB</a> tool. The tool will automatically downscale the file to sit right between 20KB and 50KB, which is the exact acceptance window.</p>\n        \n        <h2>Absolute Privacy for Personal Documents</h2>\n        <p>Never upload your official signatures or passport photos to unverified third-party cloud engines. Our client-side local optimizer executes all conversions entirely in your browser memory, meaning your document files never travel over the network. Save your time and protect your identity.</p>\n      </article>"
+  },
+  "blog/how-to-resize-passport-photo-online": {
+    "title": "How to Resize Passport Photo to 20KB/50KB/100KB Online Free",
+    "desc": "A complete guide on preparing, cropping, and resizing passport photos to strict size guidelines (20KB, 50KB, 100KB) for online applications.",
+    "keywords": "",
+    "og_title": "How to Resize Passport Photo to 20KB/50KB/100KB Online Free",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to Resize Passport Photo to Specific KB Limits Online",
+        "description": "A complete guide on preparing, cropping, and resizing passport photos to strict size guidelines (20KB, 50KB, 100KB) for online applications.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/how-to-resize-passport-photo-online",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/how-to-resize-passport-photo-online"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to Resize Passport Photo to Specific KB Limits Online",
+            "item": "https://www.imglabconverter.com/blog/how-to-resize-passport-photo-online"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>How to Resize Passport Photo to Specific KB Limits Online</h1>\n        <p>Preparing a passport photo for digital upload is one of the most frustrating aspects of online registrations. Different websites have vastly different size requirements—some demand under 20KB, others require under 50KB or 100KB, and others demand specific aspect ratios.</p>\n        \n        <h2>1. Crop to the Standard Aspect Ratio</h2>\n        <p>Before compressing, ensure your photo is cropped to a standard passport ratio (usually 3.5cm x 4.5cm or a 1:1 square ratio depending on the guidelines). You can use our <a href=\"/resize-image\">Resize Image</a> tool to crop and set explicit width and height dimensions.</p>\n        \n        <h2>2. Target the Required Size Limit</h2>\n        <p>Once cropped, navigate to the specific size-limited compressor. We provide dedicated pages that guarantee your image fits exactly within limits:</p>\n        <ul>\n          <li>For extremely small files: <a href=\"/compress-image-to-10kb\">Compress Image to 10KB</a> or <a href=\"/compress-image-to-20kb\">Compress Image to 20KB</a></li>\n          <li>For typical passport photos: <a href=\"/compress-image-to-30kb\">Compress Image to 30KB</a> or <a href=\"/compress-image-to-50kb\">Compress Image to 50KB</a></li>\n          <li>For passport/resume documents: <a href=\"/compress-image-to-100kb\">Compress Image to 100KB</a></li>\n        </ul>\n        \n        <h2>3. Compress Privately and Locally</h2>\n        <p>Select your cropped photo and hit compress. The canvas engine will output a perfectly sized JPG file that is compliant with standard government systems. Because it works locally, your personal passport photo is completely secure.</p>\n            <h2>Common Passport Photo Dimensions Reference</h2>\n      <p>Always verify the exact rules on your official embassy or portal page, since specifications can vary by visa category. Here are the most widely used standard ratios:</p>\n      <ul>\n        <li><strong>United States (Passport &amp; Visa):</strong> 2 × 2 inches (51 × 51 mm), square 1:1 ratio, typically 600 × 600 px to 1200 × 1200 px online.</li>\n        <li><strong>India (Passport, PAN, SSC, UPSC):</strong> 35 × 45 mm (or 2 × 2 inches for certain visas), often capped under 50 KB or 100 KB for portal uploads.</li>\n        <li><strong>United Kingdom &amp; EU / Schengen:</strong> 35 × 45 mm with a plain light grey or off-white background and neutral expression.</li>\n        <li><strong>Canada:</strong> 50 × 70 mm for printed passport applications with strict head-height clearance.</li>\n        <li><strong>Australia:</strong> 35–40 mm wide × 45–50 mm high, centered face with even lighting and no shadows.</li>\n      </ul>\n      <h2>Quick Checklist Before Uploading</h2>\n      <p>First frame your face using our <a href=\"/crop-image\">crop tool</a>, then set exact pixel dimensions with our <a href=\"/resize-image\">image resizer</a>, and finally use our <a href=\"/compress-image-to-50kb\">50KB</a> or <a href=\"/compress-image-to-100kb\">100KB compressor</a> if the form enforces a file-size cap.</p>\n    </article>"
+  },
+  "blog/reduce-image-size": {
+    "title": "How to Reduce Image Size Without Losing Quality",
+    "desc": "Learn what actually happens when you compress images, and how to drastically lower megabytes without noticeable visual artifacts.",
+    "keywords": "",
+    "og_title": "How to Reduce Image Size Without Losing Quality",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Reduce Image Size Without Losing Quality",
+        "description": "Learn what actually happens when you compress images, and how to drastically lower megabytes without noticeable visual artifacts.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/reduce-image-size",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/reduce-image-size"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Reduce Image Size Without Losing Quality",
+            "item": "https://www.imglabconverter.com/blog/reduce-image-size"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\">\n        <h1>Reduce Image Size Without Losing Quality</h1>\n        <p>Image bloat is the number one killer of website performance. But dropping a file from 3MB down to 300KB doesn't have to mean resorting to pixelated, blurry messes.</p>\n        <h2>Strip the Invisible Baggage</h2>\n        <p>Cameras and phones embed copious amounts of metadata (EXIF) inside the image payload. This includes GPS coordinates, camera model, lens aperture, and thumbnail previews. Passing an image through a clean <a href=\"/compress-image\">compression pipeline</a> strips this invisible data, creating instant file savings.</p>\n        <h2>Chrominance Subsampling</h2>\n        <p>The human eye is much more sensitive to shifts in brightness (luminance) than to shifts in color (chrominance). High-end compression algorithms leverage this biological reality. They effectively merge color data blocks together while keeping the brightness outlines razor sharp. To a computer analyzing the pixels, massive data has been destroyed. To a human eye staring at the screen, parsing the visual spectrum? It looks identical.</p>\n      </article>"
+  },
+  "blog/webp-vs-jpeg-which-is-better": {
+    "title": "WebP vs JPEG: Which Image Format is Better for Your Website?",
+    "desc": "A deep dive into WebP vs JPEG. Learn the technical differences, compression benefits, and why WebP is the superior format for SEO and page speed.",
+    "keywords": "",
+    "og_title": "WebP vs JPEG: Which Image Format is Better for Your Website?",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "WebP vs JPEG: Which Image Format is Better for SEO?",
+        "description": "A deep dive into WebP vs JPEG. Learn the technical differences, compression benefits, and why WebP is the superior format for SEO and page speed.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/webp-vs-jpeg-which-is-better",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/webp-vs-jpeg-which-is-better"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "WebP vs JPEG: Which Image Format is Better for SEO?",
+            "item": "https://www.imglabconverter.com/blog/webp-vs-jpeg-which-is-better"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\" style=\"max-width:800px; margin:0 auto; padding:40px;\">\n        <h1 style=\"font-size:32px; margin-bottom:20px; color:var(--text-main, #e2e8f0);\">WebP vs JPEG: Which Image Format is Better for SEO?</h1>\n        <p>For decades, JPEG has been the undisputed king of web images. But as the internet has evolved, the demand for faster, lighter, and richer experiences has outgrown the capabilities of a format created in 1992. Enter <strong>WebP</strong>.</p>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">What is WebP?</h2>\n        <p>WebP is a modern image format developed by Google specifically tailored for the web. It provides superior lossless and lossy compression, meaning it can dramatically reduce image file sizes without noticeable degradation in quality.</p>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">Key Differences: WebP vs JPEG</h2>\n        <ul>\n          <li><strong>File Size:</strong> WebP lossy images are on average <strong>25% to 34% smaller</strong> than comparable JPEG images at equivalent SSIM quality indexes.</li>\n          <li><strong>Transparency:</strong> Unlike JPEG, which strictly supports opaque backgrounds, WebP supports a lossless alpha channel (transparency) just like PNG, but at a fraction of the file size.</li>\n          <li><strong>Animation:</strong> WebP supports animation, making it a viable, lightweight alternative to bulky GIFs.</li>\n        </ul>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">The SEO Impact of Using WebP</h2>\n        <p>Google has explicitly stated that page speed is a ranking factor, specifically measured through Core Web Vitals. The <strong>Largest Contentful Paint (LCP)</strong> metric often hinges entirely on how fast your main hero image loads. By migrating from JPEG to WebP, you directly decrease the payload of your web pages, which directly improves LCP, lowers bounce rates, and boosts your organic search rankings.</p>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">Conclusion</h2>\n        <p>In 2026, there is almost no technical reason to continue using JPEG for web delivery. All modern browsers fully support WebP. If you have a massive library of legacy JPEGs, use our free <a href=\"/jpeg-to-webp\">JPEG to WebP converter</a> to bulk convert your assets instantly.</p>\n      </article>"
+  },
+  "blog/why-image-compression-improves-seo": {
+    "title": "Why Image Compression is Critical for SEO and Core Web Vitals",
+    "desc": "Learn how aggressive image compression impacts your Largest Contentful Paint (LCP), boosts Google rankings, and saves bandwidth.",
+    "keywords": "",
+    "og_title": "Why Image Compression is Critical for SEO and Core Web Vitals",
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Why Image Compression is Critical for SEO",
+        "description": "Learn how aggressive image compression impacts your Largest Contentful Paint (LCP), boosts Google rankings, and saves bandwidth.",
+        "image": "https://www.imglabconverter.com/assets/images/og-banner.png",
+        "url": "https://www.imglabconverter.com/blog/why-image-compression-improves-seo",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.imglabconverter.com/blog/why-image-compression-improves-seo"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "url": "https://www.imglabconverter.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Image Lab Converter",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imglabconverter.com/icon-512.png"
+          }
+        },
+        "datePublished": "2026-10-17",
+        "dateModified": "2026-11-25"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.imglabconverter.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://www.imglabconverter.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Why Image Compression is Critical for SEO",
+            "item": "https://www.imglabconverter.com/blog/why-image-compression-improves-seo"
+          }
+        ]
+      }
+    ],
+    "main_html": "<article class=\"seo-article glass-panel\" style=\"max-width:800px; margin:0 auto; padding:40px;\">\n        <h1 style=\"font-size:32px; margin-bottom:20px; color:var(--text-main, #e2e8f0);\">Why Image Compression is Critical for SEO</h1>\n        <p>If your website is slow, you are losing money. It's a proven fact that higher load times correlate directly with higher bounce rates. One of the primary culprits behind sluggish websites is unoptimized, bloated imagery. Here is why image compression is a mandatory step in your SEO strategy.</p>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">The Core Web Vitals Connection</h2>\n        <p>Google evaluates user experience using a set of metrics called Core Web Vitals. The most heavily weighted metric is <strong>Largest Contentful Paint (LCP)</strong>, which measures how long it takes for the largest element on the screen (usually a hero image or banner) to render.</p>\n        <p>If you upload a raw 5MB photograph directly from your camera, it might take 4 seconds to download on a 4G connection. You instantly fail the LCP check. By compressing that same image down to 100KB, it loads in milliseconds, passing the test with flying colors.</p>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">Lossy vs Lossless Compression</h2>\n        <p>There are two types of compression:</p>\n        <ul>\n          <li><strong>Lossless:</strong> Reduces file size by restructuring data without deleting any visual information. Safe, but yields minimal file size reduction.</li>\n          <li><strong>Lossy:</strong> Intelligently discards data (like minute color variations) that the human eye cannot perceive. This can reduce file sizes by up to 80% with virtually identical visual results.</li>\n        </ul>\n        <h2 style=\"font-size:24px; margin-top:30px; color:var(--text-main, #e2e8f0);\">How to Start Optimizing</h2>\n        <p>You don't need expensive software to optimize your web assets. You can use our free, browser-based <a href=\"/compress-image\">Image Compressor</a> to bulk process your images locally on your device before uploading them to your CMS.</p>\n      </article>"
+  }
+}

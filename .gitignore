@@ -32,6 +32,14 @@ desktop.ini
 # npm
 node_modules/
 npm-debug.log*
+
+# Dev & Test Artifacts
+tests/
+.pytest_cache/
+playwright-report/
+test-results/
+scratch/
+
 #docs
 PROJECT_HANDBOOK.md 
 NEW_DEVELOPER_ONBOARDING.md

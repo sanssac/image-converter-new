@@ -1,0 +1,1406 @@
+{
+  "lang_name": "Français",
+  "og_locale": "fr_FR",
+  "all_tools": "Tous les Outils",
+  "blog": "Blog",
+  "new_badge": "NOUVEAU",
+  "toggle_menu": "Afficher le menu",
+  "close_menu": "Fermer le menu",
+  "mobile_nav_label": "Navigation mobile",
+  "nav_categories": {
+    "popular": "Convertisseurs Populaires",
+    "advanced": "Formats Avancés",
+    "nextgen": "Formats Next-Gen",
+    "tools": "Outils & Filtres"
+  },
+  "mega_items": {
+    "": [
+      "Multi-Format",
+      "N'importe quel format"
+    ],
+    "jpg-to-png": [
+      "JPG → PNG",
+      "Sans perte avec transparence"
+    ],
+    "png-to-jpg": [
+      "PNG → JPG",
+      "Taille de fichier réduite"
+    ],
+    "webp-to-jpg": [
+      "WebP → JPG",
+      "Compatibilité universelle"
+    ],
+    "jpeg-to-webp": [
+      "JPEG → WebP",
+      "Format web moderne"
+    ],
+    "png-to-webp": [
+      "PNG → WebP",
+      "Format web moderne"
+    ],
+    "svg-to-png": [
+      "SVG → PNG",
+      "Pixelliser les vecteurs"
+    ],
+    "svg-to-jpg": [
+      "SVG → JPG",
+      "Vecteur vers format photo"
+    ],
+    "heic-to-jpg": [
+      "HEIC → JPG",
+      "Photos iPhone prises en charge"
+    ],
+    "png-to-ico": [
+      "PNG → ICO",
+      "Générateur de favicon"
+    ],
+    "webp-to-png": [
+      "WebP → PNG",
+      "Sans perte depuis WebP"
+    ],
+    "jpg-to-avif": [
+      "JPG → AVIF",
+      "Fichiers ultra-petits"
+    ],
+    "png-to-avif": [
+      "PNG → AVIF",
+      "Compression de nouvelle génération"
+    ],
+    "tiff-to-jpg": [
+      "TIFF → JPG",
+      "Convertir fichiers Tagged Image"
+    ],
+    "jpg-to-tiff": [
+      "JPG → TIFF",
+      "Créer des images trame"
+    ],
+    "avif-to-jpg": [
+      "AVIF → JPG",
+      "Compatibilité universelle"
+    ],
+    "avif-to-png": [
+      "AVIF → PNG",
+      "Sans perte avec transparence"
+    ],
+    "resize-image": [
+      "Redimensionner",
+      "Changer les dimensions"
+    ],
+    "crop-image": [
+      "Rogner Image",
+      "Ajuster les proportions"
+    ],
+    "watermark-image": [
+      "Filigrane",
+      "Ajouter des superpositions de texte"
+    ],
+    "photo-to-black-and-white": [
+      "Noir et Blanc",
+      "Filtre photo monochrome"
+    ],
+    "jpg-to-pdf": [
+      "JPG en PDF",
+      "Compilateur de documents"
+    ],
+    "compress-image": [
+      "Compresser",
+      "Optimisation automatique"
+    ]
+  },
+  "capsule": {
+    "fast": "Rapide",
+    "private": "100% Privé",
+    "unlimited": "Illimité"
+  },
+  "trust_badge": "100% sécurisé — les images ne quittent jamais votre appareil",
+  "footer": {
+    "tagline": "Suite en ligne 100 % privée et côté client pour convertir, compresser et éditer vos images. Vos photos ne quittent jamais votre appareil.",
+    "pill": "100 % Local & Privé",
+    "company": "Entreprise & Mentions",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "copy": "© 2026 Image Lab Converter. Tous droits réservés. Zéro envoi serveur.",
+    "badge1": "PWA côté client",
+    "badge2": "Moteur HTML5 Canvas",
+    "ad_preferences": "Préférences cookies / pub"
+  },
+  "common": {
+    "upload_aria": "Importer des fichiers image",
+    "progress_aria": "Progression de la conversion",
+    "copy_to_clipboard": "Copier l’image dans le presse-papiers",
+    "cancel": "Annuler",
+    "result_success": "Converti avec succès !",
+    "result_success_compress": "Compressé avec succès !",
+    "related_heading": "Outils gratuits connexes",
+    "faq_heading": "Foire aux questions",
+    "switch_to": "Passer à {target}",
+    "to_jpg": "En JPG",
+    "to_png": "En PNG",
+    "to_webp": "En WEBP",
+    "to_tiff": "En TIFF",
+    "more_formats_aria": "Plus de formats",
+    "more_formats_placeholder": "Plus...",
+    "to_avif": "En AVIF",
+    "to_ico": "En ICO",
+    "converting_to": "Conversion en {fmt}",
+    "convert_to": "Convertir en {fmt}",
+    "download": "Télécharger",
+    "download_fmt": "Télécharger {fmt}",
+    "drop_fmt": "Déposez les images {fmt} ici",
+    "supports_all": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+    "select_files": "Sélectionner des fichiers",
+    "select_file": "Sélectionner le fichier",
+    "quality_label": "Qualité",
+    "pdf_orientation_label": "Orientation de la page",
+    "orientation_auto": "Auto (Selon l’image)",
+    "orientation_portrait": "Portrait",
+    "orientation_landscape": "Paysage"
+  },
+  "compress_panel": {
+    "heading": "Taille Maximale Cible du Fichier",
+    "under_kb": "Moins de {n} Ko",
+    "under_1mb": "Moins de 1 Mo",
+    "custom": "Personnalisé",
+    "placeholder": "ex. 150",
+    "size_aria": "Valeur de taille cible",
+    "unit_aria": "Unité de taille cible",
+    "helper": "Le compresseur ajuste de manière itérative l'optimisation du format et redimensionne intelligemment les dimensions pour respecter strictement la taille cible.",
+    "drop_bloated": "Déposez les images ici pour compresser",
+    "drop_target": "Déposez les images ici pour compresser à moins de {size}Ko",
+    "cta": "Compresser les images",
+    "dl_cta": "Télécharger les compressées"
+  },
+  "resize_panel": {
+    "heading": "Dimensions Cibles",
+    "presets_label": "Mise à l'échelle rapide",
+    "width_label": "Largeur (px)",
+    "height_label": "Hauteur (px)",
+    "placeholder": "ex. 1080",
+    "maintain_ratio": "Conserver le ratio d'aspect (entrer une valeur pour calculer l'autre automatiquement)"
+  },
+  "crop_panel": {
+    "heading": "Format d'image & Cadrage",
+    "ratio_label": "Choisir le format",
+    "ratios": {
+      "1:1": "1:1 Carré (Avatar, Instagram)",
+      "16:9": "16:9 Grand écran (YouTube, Présentation)",
+      "4:3": "4:3 Photo standard",
+      "9:16": "9:16 Story verticale (Reels, Shorts, TikTok)",
+      "3:2": "3:2 Reflex classique",
+      "custom": "Coordonnées personnalisées (X, Y, L, H)"
+    },
+    "x_label": "X (px)",
+    "y_label": "Y (px)",
+    "w_label": "Largeur (px)",
+    "h_label": "Hauteur (px)",
+    "auto_placeholder": "Auto"
+  },
+  "watermark_panel": {
+    "heading": "Paramètres du Filigrane",
+    "text_label": "Texte du filigrane (laisser vide pour aucun)",
+    "text_placeholder": "© 2026 Votre Nom",
+    "size_label": "Taille du texte (px)",
+    "pos_label": "Position",
+    "positions": {
+      "bottom-right": "En bas à droite",
+      "bottom-left": "En bas à gauche",
+      "top-right": "En haut à droite",
+      "top-left": "En haut à gauche",
+      "center": "Centre"
+    }
+  },
+  "howto": {
+    "convert_title": "Comment convertir des images en ligne",
+    "compress_title": "Comment compresser des images en ligne",
+    "step1_name": "Téléverser des images",
+    "step1_text": "Glissez-déposez vos fichiers dans la zone de dépôt ou cliquez sur sélectionner.",
+    "step2_convert_name": "Sélectionner le format de sortie",
+    "step2_convert_text": "Sélectionnez le format de sortie souhaité dans les onglets (ex. JPG, PNG, WEBP, AVIF).",
+    "step2_compress_name": "Sélectionner la taille cible",
+    "step2_compress_text": "Choisissez une taille cible prédéfinie (ex. moins de 50Ko ou 100Ko) ou saisissez une limite.",
+    "step3_name": "Télécharger le résultat",
+    "step3_text": "Cliquez sur le bouton d'action et téléchargez instantanément vos fichiers."
+  },
+  "related_labels": {
+    "": "Convertir plusieurs formats",
+    "jpg-to-png": "Convertir JPG en PNG",
+    "png-to-jpg": "Convertir PNG en JPG",
+    "webp-to-jpg": "Convertir WebP en JPG",
+    "webp-to-png": "Convertir WebP en PNG",
+    "jpeg-to-webp": "Convertir JPEG en WebP",
+    "png-to-webp": "Convertir PNG en WebP",
+    "jpg-to-avif": "Convertir JPG en AVIF",
+    "png-to-avif": "Convertir PNG en AVIF",
+    "avif-to-jpg": "Convertir AVIF en JPG",
+    "avif-to-png": "Convertir AVIF en PNG",
+    "heic-to-jpg": "Convertir HEIC en JPG",
+    "png-to-ico": "Convertir PNG en ICO",
+    "svg-to-jpg": "Convertir SVG en JPG",
+    "svg-to-png": "Convertir SVG en PNG",
+    "tiff-to-jpg": "Convertir TIFF en JPG",
+    "jpg-to-tiff": "Convertir JPG en TIFF",
+    "resize-image": "Redimensionner des images",
+    "crop-image": "Rogner une image",
+    "watermark-image": "Ajouter un filigrane",
+    "photo-to-black-and-white": "Photo en noir et blanc",
+    "jpg-to-pdf": "Convertir JPG en PDF",
+    "compress-image": "Compresser image (Personnalisé)",
+    "compress-image-to-10kb": "Compresser Image à 10Ko",
+    "compress-image-to-20kb": "Compresser Image à 20Ko",
+    "compress-image-to-30kb": "Compresser Image à 30Ko",
+    "compress-image-to-50kb": "Compresser Image à 50Ko",
+    "compress-image-to-100kb": "Compresser Image à 100Ko",
+    "compress-image-to-200kb": "Compresser Image à 200Ko",
+    "compress-image-to-500kb": "Compresser Image à 500Ko",
+    "compress-jpg-to-100kb": "Compresser JPG à 100Ko",
+    "compress-jpeg-to-100kb": "Compresser JPEG à 100Ko",
+    "compress-png-to-100kb": "Compresser PNG à 100Ko"
+  },
+  "tools": {
+    "": {
+      "title": "Convertisseur d'Images Gratuit en Ligne | Rapide, Sécurisé",
+      "desc": "Convertissez WEBP, HEIC, PNG, JPG et plus en ligne. Traitement par lots gratuit et entièrement privé sans envoi de fichiers.",
+      "keywords": "convertisseur image, convertir heic en jpg, convertir webp en jpg, png en jpg",
+      "h1": "Convertisseur d'Images",
+      "sub": "Notre convertisseur traite vos images directement dans votre navigateur. Nous prenons en charge PNG, JPG, GIF, WEBP et HEIC. Ajustez la résolution, la qualité et la taille.",
+      "dz_h2": "Sélectionnez votre fichier ici pour commencer",
+      "dz_p": "ou déposez votre fichier ici.",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir les images",
+      "dl_cta": "Télécharger",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "En JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "En PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "En WEBP"
+        },
+        {
+          "target": "image/tiff",
+          "text": "En TIFF"
+        }
+      ],
+      "article_html": "<h2>Conversion d'images par lots rapide et sécurisée</h2>\n      <p>L'optimisation de vos images est cruciale pour la vitesse de votre site et le stockage. Changez de format en un clic.</p>\n      <p>Vos images sont traitées localement par votre navigateur web. Aucun fichier n'est téléchargé sur des serveurs externes.</p>",
+      "faqs": [
+        {
+          "q": "Ce convertisseur d'images en ligne est-il gratuit ?",
+          "a": "Oui, notre outil est 100 % gratuit sans limite de taille ni filigranes."
+        },
+        {
+          "q": "Mes images sont-elles en sécurité ?",
+          "a": "Absolument. Vos photos restent sur votre appareil et sont traitées en local."
+        },
+        {
+          "q": "Quels formats d'images sont pris en charge ?",
+          "a": "Nous supportons de nombreux formats populaires, dont JPG, PNG, WEBP et HEIC."
+        }
+      ]
+    },
+    "avif-to-png": {
+      "title": "Convertir AVIF en PNG Gratuit en Ligne | Image Lab Converter",
+      "desc": "Convertissez vos images AVIF en PNG sans perte gratuitement. Préservation intégrale de la transparence et des détails graphiques.",
+      "keywords": "",
+      "h1": "Convertir AVIF en PNG Gratuit en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images AVIF ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en PNG",
+      "dl_cta": "Télécharger PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Conversion en PNG"
+        }
+      ],
+      "article_html": "<h2>Comment convertir AVIF en PNG haute fidélité</h2>\n      <p>Le format PNG est idéal pour préserver la netteté absolue et les fonds transparents lors de la conversion de fichiers AVIF.</p>\n      <h3>Préservez la Transparence et la Netteté</h3>\n      <p>PNG est le format de référence pour les icônes, captures d’écran, détourages et graphiques nécessitant un fond transparent sans perte de qualité. Convertir <strong>AVIF en PNG</strong> facilite leur utilisation dans Photoshop, Figma, Canva ou PowerPoint.</p>\n      <h3>Rapide, Gratuit et Sans Envoi de Fichiers</h3>\n      <p>Chaque image est décodée localement dans votre navigateur pour protéger vos contenus confidentiels. Pour des photos sans transparence, le format JPG produira généralement des fichiers plus compacts.</p>",
+      "faqs": [
+        {
+          "q": "Le format PNG gère-t-il la transparence ?",
+          "a": "Oui, le canal alpha est préservé sans aucune perte de qualité."
+        },
+        {
+          "q": "Puis-je convertir par lot ?",
+          "a": "Absolument, traitez plusieurs fichiers simultanément et téléchargez-les en ZIP."
+        }
+      ]
+    },
+    "png-to-webp": {
+      "title": "Convertir PNG en WebP Gratuit en Ligne | Image Lab Converter",
+      "desc": "Convertissez vos images PNG en WebP gratuitement. Réduisez la taille jusqu à 80% avec transparence préservée. Traitement local sécurisé.",
+      "keywords": "",
+      "h1": "Convertir PNG en WebP Gratuit en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images PNG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en WebP",
+      "dl_cta": "Télécharger WebP",
+      "tabs": [
+        {
+          "target": "image/webp",
+          "text": "Conversion en WebP"
+        }
+      ],
+      "article_html": "<h2>Comment convertir PNG en WebP en toute sécurité</h2>\n      <p>La conversion de PNG vers WebP optimise considérablement les temps de chargement web tout en maintenant une transparence parfaite.</p>",
+      "faqs": [
+        {
+          "q": "WebP prend-il en charge la transparence comme PNG ?",
+          "a": "Oui ! Le format WebP gère le canal alpha avec une compression supérieure."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Non. Tout le traitement se fait à 100% localement dans votre navigateur."
+        }
+      ]
+    },
+    "avif-to-jpg": {
+      "title": "Convertir AVIF en JPG Gratuit en Ligne | Image Lab Converter",
+      "desc": "Convertissez vos images AVIF en format JPG universel gratuitement. Compatibilité maximale pour tous vos appareils et logiciels.",
+      "keywords": "",
+      "h1": "Convertir AVIF en JPG Gratuit en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images AVIF ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en JPG",
+      "dl_cta": "Télécharger JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Conversion en JPG"
+        }
+      ],
+      "article_html": "<h2>Comment convertir AVIF en JPG facilement</h2>\n      <p>Le format AVIF offre une excellente compression mais manque parfois de compatibilité. Le convertir en JPG garantit une lecture universelle.</p>\n      <h3>Rendez Vos Images AVIF Universellement Compatibles</h3>\n      <p>Bien que très performant sur le web moderne, le format AVIF est encore refusé par certains éditeurs photo, outils bureautiques et portails de dépôt. Convertir <strong>AVIF en JPG</strong> rend vos images exploitables partout instantanément.</p>\n      <h3>Quel Format Choisir ?</h3>\n      <p>Pour conserver la transparence ou des bords très nets sur un logo, privilégiez la conversion vers PNG. Pour les photographies classiques, JPG assure un excellent compromis entre poids réduit et compatibilité universelle.</p>",
+      "faqs": [
+        {
+          "q": "Pourquoi convertir AVIF en JPG ?",
+          "a": "JPG est lisible par tous les appareils, systèmes d exploitation et logiciels."
+        },
+        {
+          "q": "La qualité est-elle conservée ?",
+          "a": "Oui, la conversion applique un encodage précis à 92% de qualité."
+        }
+      ]
+    },
+    "jpg-to-png": {
+      "title": "Convertisseur JPG en PNG Gratuit | Image Lab Converter",
+      "desc": "Convertissez JPG en PNG en ligne gratuitement. Idéal pour préserver la transparence.",
+      "keywords": "jpg en png, convertir jpg en png, image transparente",
+      "h1": "Convertisseur JPG en PNG",
+      "sub": "",
+      "dz_h2": "Déposez les images JPG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en PNG",
+      "dl_cta": "Télécharger PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Conversion en PNG"
+        }
+      ],
+      "article_html": "<h2>Comment exporter vos fichiers JPG vers le format sans perte PNG</h2>\n      <p>Le format PNG préserve la fidélité de chaque pixel. Utile si vous avez besoin d'importer des graphiques dans des logiciels d'édition.</p>\n      <p>Aucune donnée n'est envoyée à l'extérieur.</p>",
+      "faqs": [
+        {
+          "q": "Le format PNG supporte-t-il la transparence ?",
+          "a": "Oui, le canal Alpha est pleinement supporté dans toutes les variantes PNG."
+        },
+        {
+          "q": "Combien d'images puis-je charger ?",
+          "a": "Il n'y a aucune restriction de volume."
+        }
+      ]
+    },
+    "png-to-jpg": {
+      "title": "Convertisseur PNG en JPG | Image Lab Converter",
+      "desc": "Convertissez vos images PNG en JPG en ligne gratuitement. Idéal pour réduire le poids des fichiers.",
+      "keywords": "",
+      "h1": "Convertisseur PNG en JPG",
+      "sub": "",
+      "dz_h2": "Déposez les images PNG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en JPG",
+      "dl_cta": "Télécharger JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Conversion en JPG"
+        }
+      ],
+      "article_html": "<h2>Comment exporter vos fichiers PNG vers le format compressé JPG</h2>\n      <p>Les fichiers JPG sont hautement compressés et compatibles avec tous les systèmes de partage de fichiers et réseaux sociaux.</p>\n      <p>Traitement local instantané et totalement privé.</p>",
+      "faqs": [
+        {
+          "q": "Qu'advient-il des zones transparentes ?",
+          "a": "Elles sont remplacées par une couleur blanche unie par défaut."
+        },
+        {
+          "q": "Y a-t-il des limites de taille ?",
+          "a": "Non, traitez vos images en toute liberté."
+        }
+      ]
+    },
+    "webp-to-jpg": {
+      "title": "Convertisseur WebP en JPG | Image Lab Converter",
+      "desc": "Convertissez des fichiers WebP en JPG en ligne gratuitement. Compatibilité universelle garantie.",
+      "keywords": "webp en jpg, convertir webp en jpg, image webp",
+      "h1": "Convertisseur WebP en JPG",
+      "sub": "",
+      "dz_h2": "Déposez les images WebP ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en JPG",
+      "dl_cta": "Télécharger JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Conversion en JPG"
+        }
+      ],
+      "article_html": "<h2>Comment exporter vos visuels WebP au format JPG classique</h2>\n      <p>Le format JPG assure que vos photos s'afficheront de manière identique sur n'importe quel appareil électronique.</p>\n      <p>Conversion locale rapide et 100% anonyme.</p>",
+      "faqs": [
+        {
+          "q": "Le rendu est-il rapide ?",
+          "a": "Oui, la conversion s'effectue en une fraction de seconde grâce à notre technologie."
+        },
+        {
+          "q": "Y a-t-il des limites de taille ?",
+          "a": "Aucune limite n'est imposée."
+        }
+      ]
+    },
+    "webp-to-png": {
+      "title": "Convertisseur WebP en PNG | Image Lab Converter",
+      "desc": "Convertissez vos fichiers WebP en PNG transparents gratuitement en ligne.",
+      "keywords": "webp en png, convertir webp en png, webp transparent",
+      "h1": "Convertisseur WebP en PNG",
+      "sub": "",
+      "dz_h2": "Déposez les images WebP ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en PNG",
+      "dl_cta": "Télécharger PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Conversion en PNG"
+        }
+      ],
+      "article_html": "<h2>Exporter vos graphiques WebP au format sans perte PNG</h2>\n      <p>Pour retravailler des images WebP dans des éditeurs graphiques en préservant chaque pixel et la transparence.</p>\n      <p>Tout se déroule en local sur votre appareil.</p>",
+      "faqs": [
+        {
+          "q": "Le PNG est-il plus lourd ?",
+          "a": "Oui, car le PNG utilise une compression sans perte, mais il garantit un résultat pixel-perfect."
+        },
+        {
+          "q": "Est-ce gratuit ?",
+          "a": "Oui, 100% gratuit."
+        }
+      ]
+    },
+    "jpeg-to-webp": {
+      "title": "Convertisseur JPEG en WebP | Image Lab Converter",
+      "desc": "Convertissez JPEG en WebP en ligne gratuitement pour améliorer le référencement web.",
+      "keywords": "jpeg en webp, convertir jpeg en webp, compression webp",
+      "h1": "Convertisseur JPEG en WebP",
+      "sub": "",
+      "dz_h2": "Déposez les images JPEG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en WebP",
+      "dl_cta": "Télécharger WebP",
+      "tabs": [
+        {
+          "target": "image/webp",
+          "text": "Conversion en WebP"
+        }
+      ],
+      "article_html": "<h2>Optimiser vos JPEG en images de nouvelle génération WebP</h2>\n      <p>WebP réduit la taille de vos fichiers JPEG tout en conservant une excellente qualité. Idéal pour optimiser les performances SEO de votre site.</p>\n      <p>Traitement ultra-rapide directement dans votre navigateur.</p>",
+      "faqs": [
+        {
+          "q": "WebP est-il supporté par Google ?",
+          "a": "Oui, c'est un format créé par Google spécialement recommandé pour les sites web."
+        },
+        {
+          "q": "Puis-je l'utiliser gratuitement ?",
+          "a": "Oui, le convertisseur est 100% gratuit."
+        }
+      ]
+    },
+    "jpg-to-avif": {
+      "title": "Convertisseur JPG en AVIF | Image Lab Converter",
+      "desc": "Convertissez vos images JPG en AVIF gratuitement en ligne. Format de nouvelle génération.",
+      "keywords": "jpg en avif, convertir jpg en avif, compression avif",
+      "h1": "Convertisseur JPG en AVIF",
+      "sub": "",
+      "dz_h2": "Déposez les images JPG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en AVIF",
+      "dl_cta": "Télécharger AVIF",
+      "tabs": [
+        {
+          "target": "image/avif",
+          "text": "Conversion en AVIF"
+        }
+      ],
+      "article_html": "<h2>Optimiser vos JPG au format ultra-performant AVIF</h2>\n      <p>Le format AVIF offre le meilleur ratio compression/qualité actuellement disponible sur le web, surpassant même le format WebP.</p>\n      <p>Vos images sont converties localement sur votre ordinateur.</p>",
+      "faqs": [
+        {
+          "q": "Qu'est-ce que l'AVIF ?",
+          "a": "C'est un format ouvert basé sur le codec vidéo AV1 qui révolutionne la compression d'image."
+        },
+        {
+          "q": "Mes données sont-elles envoyées sur internet ?",
+          "a": "Non, aucun envoi de fichier n'est effectué."
+        }
+      ]
+    },
+    "png-to-avif": {
+      "title": "Convertisseur PNG en AVIF | Image Lab Converter",
+      "desc": "Convertissez vos PNG en AVIF gratuitement en ligne. Conservez la transparence avec une compression maximale.",
+      "keywords": "png en avif, convertir png en avif, avif transparent",
+      "h1": "Convertisseur PNG en AVIF",
+      "sub": "",
+      "dz_h2": "Déposez les images PNG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en AVIF",
+      "dl_cta": "Télécharger AVIF",
+      "tabs": [
+        {
+          "target": "image/avif",
+          "text": "Conversion en AVIF"
+        }
+      ],
+      "article_html": "<h2>Compacter vos graphiques PNG avec la transparence au format AVIF</h2>\n      <p>Pour optimiser vos logos et icônes transparents sur le web, la conversion PNG en AVIF est la solution technique la plus performante.</p>\n      <p>Pas d'envoi externe, tout est traité par votre navigateur.</p>",
+      "faqs": [
+        {
+          "q": "Pourquoi choisir l'AVIF plutôt que le PNG ?",
+          "a": "AVIF permet d'alléger le poids de vos pages web tout en conservant la netteté et la transparence."
+        },
+        {
+          "q": "Est-ce gratuit ?",
+          "a": "Oui, le service est totalement gratuit."
+        }
+      ]
+    },
+    "heic-to-jpg": {
+      "title": "Convertisseur HEIC en JPG Gratuit | Image Lab Converter",
+      "desc": "Convertissez vos photos HEIC iPhone en JPG en ligne. 100% privé, traitement en local ultra-rapide.",
+      "keywords": "heic en jpg, convertir heic en jpg, photo iphone en jpg",
+      "h1": "Convertisseur HEIC en JPG",
+      "sub": "",
+      "dz_h2": "Déposez les images HEIC ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en JPG",
+      "dl_cta": "Télécharger JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Conversion en JPG"
+        }
+      ],
+      "article_html": "<h2>Convertir les photos HEIC d'iPhone vers JPG sans risque</h2>\n      <p>Le format HEIC d'Apple offre une excellente compression mais pose des problèmes de compatibilité majeurs. Notre convertisseur transforme vos fichiers en JPG standards utilisables partout.</p>\n      <p>Grâce au traitement HTML5 local, vos photos privées restent sur votre appareil.</p>\n      <h3>Pourquoi Convertir les Photos HEIC en JPG ?</h3>\n      <p>Le format HEIC utilisé par l’iPhone économise de l’espace, mais il reste incompatible avec de nombreux logiciels Windows, sites web et formulaires officiels. La conversion en JPG garantit une ouverture immédiate sur presque tous les appareils et services d’impression.</p>\n      <h3>Traitement Local et Confidentialité Totale</h3>\n      <p>Vos photos HEIC ne quittent jamais votre appareil : la conversion s’effectue intégralement dans votre navigateur. Traitez plusieurs fichiers par lot et téléchargez vos images JPG en un clic.</p>",
+      "faqs": [
+        {
+          "q": "Puis-je convertir plusieurs photos HEIC à la fois ?",
+          "a": "Oui, vous pouvez faire glisser tout un lot de photos HEIC et les convertir simultanément."
+        },
+        {
+          "q": "Est-ce que ça fonctionne sur mobile ?",
+          "a": "Parfaitement. Cela fonctionne sur iPhone, iPad, Android et ordinateurs de bureau."
+        }
+      ]
+    },
+    "png-to-ico": {
+      "title": "Convertisseur PNG en ICO | Générateur de Favicon Gratuit",
+      "desc": "Convertissez des PNG en fichiers ICO en ligne gratuitement. Parfait pour créer les favicons de sites web.",
+      "keywords": "png en ico, générateur favicon, icône site web",
+      "h1": "PNG en ICO Générateur de Favicon",
+      "sub": "",
+      "dz_h2": "Déposez les images PNG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en ICO",
+      "dl_cta": "Télécharger ICO",
+      "tabs": [
+        {
+          "target": "image/x-icon",
+          "text": "Conversion en ICO"
+        }
+      ],
+      "article_html": "<h2>Créer facilement un favicon à partir d'un fichier PNG</h2>\n      <p>Pour que votre site web dispose d'un favicon propre visible dans les onglets, convertissez simplement votre logo PNG au format ICO.</p>\n      <p>Conversion ultra-sécurisée locale sans aucun intermédiaire cloud.</p>",
+      "faqs": [
+        {
+          "q": "La transparence est-elle conservée ?",
+          "a": "Oui, le canal transparent du fichier PNG d'origine est parfaitement préservé."
+        },
+        {
+          "q": "Puis-je l'utiliser pour des projets commerciaux ?",
+          "a": "Oui, l'outil est libre d'utilisation sans aucune restriction."
+        }
+      ]
+    },
+    "svg-to-jpg": {
+      "title": "Convertisseur SVG en JPG | Image Lab Converter",
+      "desc": "Convertissez vos fichiers vectoriels SVG en images JPG en ligne gratuitement.",
+      "keywords": "svg en jpg, convertir svg en jpg, pixelliser vecteur",
+      "h1": "Convertisseur SVG en JPG",
+      "sub": "Instantly convert your SVG vector graphics and paths to JPG image format. All conversion runs locally in your browser — your files never leave your device.",
+      "dz_h2": "Déposez les images SVG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en JPG",
+      "dl_cta": "Télécharger JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Conversion en JPG"
+        }
+      ],
+      "article_html": "<h2>Comment pixelliser vos tracés vectoriels SVG en fichiers JPG</h2>\n      <p>Pour intégrer vos illustrations SVG dans des présentations ou des portfolios en ligne, la conversion en JPG est idéale.</p>\n      <p>Rendu sécurisé et sans perte directement sur votre poste de travail.</p>",
+      "faqs": [
+        {
+          "q": "Le format JPG supporte-t-il les tracés vectoriels ?",
+          "a": "Non, le JPG est un format de grille de pixels (raster), le fichier final n'est donc plus librement étirable."
+        },
+        {
+          "q": "Quelle est la couleur de fond par défaut ?",
+          "a": "La transparence est remplacée par un fond blanc uni."
+        }
+      ]
+    },
+    "svg-to-png": {
+      "title": "Convertisseur SVG en PNG | Image Lab Converter",
+      "desc": "Convertissez vos tracés SVG en images PNG transparentes gratuitement en ligne.",
+      "keywords": "svg en png, convertir svg en png, svg transparent",
+      "h1": "Convertisseur SVG en PNG",
+      "sub": "",
+      "dz_h2": "Déposez les images SVG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en PNG",
+      "dl_cta": "Télécharger PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Conversion en PNG"
+        }
+      ],
+      "article_html": "<h2>Pixelliser des illustrations SVG au format PNG avec la transparence</h2>\n      <p>Idéal pour l'intégration d'icônes personnalisées et d'éléments d'interface utilisateur sur tous vos sites web.</p>\n      <p>Toutes les étapes sont réalisées en local dans le navigateur.</p>",
+      "faqs": [
+        {
+          "q": "La transparence est-elle conservée ?",
+          "a": "Oui, le canal transparent du fichier vectoriel SVG d'origine est préservé."
+        },
+        {
+          "q": "Y a-t-il des limites de taille pour le fichier d'entrée ?",
+          "a": "L'outil supporte la majorité des fichiers vectoriels standard sans restrictions."
+        }
+      ]
+    },
+    "tiff-to-jpg": {
+      "title": "Convertisseur TIFF en JPG | Image Lab Converter",
+      "desc": "Convertissez vos fichiers TIFF en images JPG en ligne gratuitement. Réduisez le poids des fichiers.",
+      "keywords": "tiff en jpg, convertir tiff en jpg, image matricielle",
+      "h1": "Convertisseur TIFF en JPG",
+      "sub": "",
+      "dz_h2": "Déposez les images TIFF ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en JPG",
+      "dl_cta": "Télécharger JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Conversion en JPG"
+        }
+      ],
+      "article_html": "<h2>Comment optimiser vos clichés TIFF en fichiers JPG compressés</h2>\n      <p>Les fichiers TIFF sont lourds et complexes. Les convertir en JPG les rend instantanément compatibles avec la plupart des visionneuses d'images et réseaux.</p>\n      <p>Rendu sécurisé et sans intermédiaire cloud.</p>",
+      "faqs": [
+        {
+          "q": "Les calques TIFF sont-ils conservés ?",
+          "a": "Non, le format JPG ne gérant pas les calques, l'image finale est aplatie."
+        },
+        {
+          "q": "Y a-t-il des limites de taille pour le fichier d'entrée ?",
+          "a": "L'outil supporte la majorité des fichiers TIFF standard."
+        }
+      ]
+    },
+    "jpg-to-tiff": {
+      "title": "Convertisseur JPG en TIFF | Image Lab Converter",
+      "desc": "Convertissez vos images JPG en fichiers TIFF en ligne gratuitement. Idéal pour l'impression professionnelle.",
+      "keywords": "jpg en tiff, convertir jpg en tiff, image tiff gratuit",
+      "h1": "Convertisseur JPG en TIFF",
+      "sub": "",
+      "dz_h2": "Déposez les images JPG ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en TIFF",
+      "dl_cta": "Télécharger TIFF",
+      "tabs": [
+        {
+          "target": "image/tiff",
+          "text": "Conversion en TIFF"
+        }
+      ],
+      "article_html": "<h2>Comment exporter vos images JPG vers le format TIFF</h2>\n      <p>TIFF est largement utilisé dans l'édition et l'imprimerie pour sa gestion rigoureuse des données matricielles.</p>\n      <p>Traitement sécurisé en local sans transfert cloud.</p>",
+      "faqs": [
+        {
+          "q": "Pourquoi convertir en TIFF ?",
+          "a": "Le format TIFF évite les pertes de compression lors des sauvegardes successives."
+        },
+        {
+          "q": "Est-ce gratuit ?",
+          "a": "Oui, l'outil est totalement gratuit et livre d'accès."
+        }
+      ]
+    },
+    "resize-image": {
+      "title": "Redimensionner une Image Gratuitement | Image Lab",
+      "desc": "Modifiez la taille et les dimensions de vos images en ligne gratuitement. Traitement local et privé.",
+      "keywords": "redimensionner image, changer taille photo, redimensionneur image gratuit",
+      "h1": "Redimensionner des Images en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir les images",
+      "dl_cta": "Télécharger",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "En JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "En PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "En WEBP"
+        }
+      ],
+      "article_html": "<h2>Comment changer la taille de vos images en toute sécurité</h2>\n      <p>Ajuster la taille en pixels de vos images est nécessaire pour le web et les réseaux sociaux. Redimensionnez vos fichiers en quelques clics.</p>\n      <p>Vos fichiers restent sur votre machine pour une confidentialité totale.</p>\n      <h3>Redimensionnez Vos Images Sans Déformation</h3>\n      <p>Réduisez ou ajustez la largeur et la hauteur de vos photos en pixels ou en pourcentage. Conservez le verrouillage des proportions pour éviter toute distorsion lors de la préparation d’images pour votre blog, boutique en ligne ou présentation.</p>\n      <h3>Traitement par Lot Instantané</h3>\n      <p>Sélectionnez plusieurs images simultanément et exportez-les aux bonnes dimensions directement depuis votre navigateur, rapidement et sans limite artificielle.</p>",
+      "faqs": [
+        {
+          "q": "Le ratio d'aspect est-il préservé ?",
+          "a": "Oui, vous pouvez verrouiller le ratio pour que vos images ne soient pas étirées."
+        },
+        {
+          "q": "Y a-t-il une limite de taille ?",
+          "a": "Non, le traitement se fait localement sans aucune limite."
+        }
+      ]
+    },
+    "crop-image": {
+      "title": "Rogner une Image Gratuit en Ligne | Image Lab Converter",
+      "desc": "Recadrez vos images en ligne gratuitement sans téléversement. Carré 1:1, 16:9 paysage, 9:16 story et dimensions personnalisées.",
+      "keywords": "",
+      "h1": "Rogner une Image Gratuit en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez l'image à rogner",
+      "dz_p": "Prend en charge tous les principaux formats raster et vectoriels",
+      "btn_local": "Appareil",
+      "cta": "Rogner et enregistrer",
+      "dl_cta": "Télécharger l'image rognée",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "En JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "En PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "En WEBP"
+        }
+      ],
+      "article_html": "<h2>Comment rogner vos photos avec précision</h2>\n      <p>Recadrez facilement vos images pour Instagram (1:1), YouTube (16:9) ou TikTok/Reels (9:16) directement dans votre navigateur web.</p>\n      <h3>Recadrez Vos Photos avec Précision</h3>\n      <p>Adaptez facilement vos visuels aux réseaux sociaux, bannières, miniatures ou photos d’identité grâce aux ratios prédéfinis (1:1, 4:3, 16:9) ou aux dimensions personnalisées. L’aperçu interactif permet d’ajuster le cadrage avant le téléchargement.</p>\n      <h3>Sécurité Locale Garantie</h3>\n      <p>Aucun fichier n’est téléversé sur un serveur : vos documents sensibles, scans et photos personnelles restent strictement sur votre appareil pendant le recadrage.</p>",
+      "faqs": [
+        {
+          "q": "Quels ratios sont proposés ?",
+          "a": "Sont pris en charge : 1:1 Carré, 16:9 Écran large, 4:3, 9:16 Vertical, 3:2 et recadrage sur mesure."
+        },
+        {
+          "q": "Y a-t-il une perte de qualité ?",
+          "a": "Non, le recadrage extrait directement les pixels d origine à pleine résolution."
+        }
+      ]
+    },
+    "watermark-image": {
+      "title": "Ajouter un Filigrane sur vos Images | Image Lab Converter",
+      "desc": "Ajoutez des filigranes textuels à vos photos en ligne gratuitement. Protégez vos droits d'auteur localement.",
+      "keywords": "ajouter filigrane image, filigrane gratuit en ligne, protection photos",
+      "h1": "Ajouter un Filigrane sur des Images",
+      "sub": "",
+      "dz_h2": "Déposez les images ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir les images",
+      "dl_cta": "Télécharger",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "En JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "En PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "En WEBP"
+        }
+      ],
+      "article_html": "<h2>Comment protéger vos images avec un filigrane en ligne</h2>\n      <p>Le filigrane est idéal pour marquer la propriété de vos clichés avant diffusion. Choisissez le texte, la taille et la position.</p>\n      <p>Le traitement est effectué entièrement dans votre navigateur pour une sécurité totale.</p>",
+      "faqs": [
+        {
+          "q": "Puis-je traiter des lots d'images ?",
+          "a": "Oui, glissez-déposez plusieurs fichiers pour leur appliquer le filigrane simultanément."
+        },
+        {
+          "q": "Les photos originales sont-elles modifiées ?",
+          "a": "Non, vous téléchargez de nouveaux fichiers avec le filigrane incrusté."
+        }
+      ]
+    },
+    "photo-to-black-and-white": {
+      "title": "Convertir Photo en Noir et Blanc | Image Lab Converter",
+      "desc": "Transformez vos photos couleur en noir et blanc (niveaux de gris) en ligne. 100% sécurisé.",
+      "keywords": "photo en noir et blanc, niveaux de gris en ligne, filtre photo gratuit",
+      "h1": "Convertir Photo en Noir et Blanc",
+      "sub": "",
+      "dz_h2": "Déposez les images ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Convertir en Noir et Blanc",
+      "dl_cta": "Télécharger",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Convertir en Noir et Blanc"
+        }
+      ],
+      "article_html": "<h2>Créer de superbes visuels monochromes en ligne</h2>\n      <p>Donnez une dimension classique à vos clichés en un instant avec notre filtre monochrome intelligent.</p>\n      <p>Rendu direct dans votre navigateur web sans transfert réseau.</p>",
+      "faqs": [
+        {
+          "q": "Quels formats puis-je importer ?",
+          "a": "Nous prenons en charge JPG, PNG, WEBP et HEIC."
+        },
+        {
+          "q": "Mes fichiers sont-ils stockés ?",
+          "a": "Non, aucun stockage externe n'est utilisé."
+        }
+      ]
+    },
+    "jpg-to-pdf": {
+      "title": "Convertisseur JPG en PDF | Compiler des Images en PDF",
+      "desc": "Convertissez vos images JPG en un seul fichier PDF en ligne gratuitement. Rendu local sécurisé.",
+      "keywords": "jpg en pdf, assembler pdf, images en pdf gratuit, convertisseur image pdf",
+      "h1": "Convertisseur JPG en PDF",
+      "sub": "",
+      "dz_h2": "Déposez les images ici",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner le fichier",
+      "cta": "Compiler en PDF",
+      "dl_cta": "Télécharger le PDF",
+      "tabs": [
+        {
+          "target": "application/pdf",
+          "text": "Convertir en PDF"
+        }
+      ],
+      "article_html": "<h2>Comment assembler vos documents JPG dans un fichier PDF</h2>\n      <p>Parfait pour regrouper des reçus, des pièces d'identité ou des portfolios. Vos images sont mises à l'échelle et centrées automatiquement.</p>\n      <p>Tout le processus est client-side, gardant vos documents confidentiels.</p>",
+      "faqs": [
+        {
+          "q": "Quels formats d'image sont acceptés ?",
+          "a": "Vous pouvez insérer des fichiers JPG, PNG, WEBP et HEIC."
+        },
+        {
+          "q": "Combien de pages puis-je générer ?",
+          "a": "Il n'y a aucune limite du nombre de pages."
+        }
+      ]
+    },
+    "compress-image": {
+      "title": "Compresser des Images en Ligne Gratuitement | Image Lab Converter",
+      "desc": "Compressez vos images en ligne gratuitement. Réduisez le poids de vos fichiers PNG, JPG, WEBP tout en préservant la qualité.",
+      "keywords": "",
+      "h1": "Compresser des Images en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment compresser vos images en toute sécurité</h2>\n      <p>La compression des images est essentielle pour accélérer le chargement des pages web. Notre outil vous permet de réduire le poids des fichiers en quelques clics.</p>\n      <p>Grâce au traitement 100% local, vos fichiers restent strictement sur votre machine.</p>\n      <h3>Optimisez Vos Images Sans Perte Visible</h3>\n      <p>Pour obtenir des fichiers légers adaptés aux formulaires administratifs, aux e-mails et aux sites rapides, choisissez une taille cible (50 Ko, 100 Ko ou personnalisée) et laissez notre moteur ajuster automatiquement la compression et les dimensions. Les photos détaillées s’optimisent mieux en JPG ou WebP, tandis que les captures d’écran restent plus nettes en PNG. Tout est traité localement dans votre navigateur.</p>\n      <h3>Idéal pour le Web et les Démarches en Ligne</h3>\n      <p>Réduisez rapidement le poids de vos visuels produits, améliorez le score de vitesse SEO de votre site et respectez les limites de taille des plateformes d’inscription ou de recrutement sans jamais envoyer vos fichiers sur un serveur distant.</p>",
+      "faqs": [
+        {
+          "q": "La compression est-elle gratuite ?",
+          "a": "Oui, c'est entièrement gratuit, illimité et sans filigranes."
+        },
+        {
+          "q": "Mes données sont-elles protégées ?",
+          "a": "Tout à fait. Les images ne quittent jamais votre navigateur."
+        }
+      ]
+    },
+    "compress-image-to-10kb": {
+      "title": "Compresser Image à 10KB | Gratuit, Privé et Rapide",
+      "desc": "Compressez vos images à moins de 10KB gratuitement en ligne. Optimisation locale et sécurisée de JPG, PNG et WEBP.",
+      "keywords": "",
+      "h1": "Compresser Image à 10KB",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 10Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment réduire le poids d'une image à 10KB</h2>\n      <p>Pour les signatures électroniques ou les formulaires administratifs stricts, notre outil réduit rapidement vos images sous les 10KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 10Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 10Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 10Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 10Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-image-to-20kb": {
+      "title": "Compresser Image à 20KB en Ligne | Sans Téléchargement",
+      "desc": "Compressez vos images à moins de 20KB gratuitement en ligne. Optimisation locale et ultra-rapide de JPG, PNG et WEBP.",
+      "keywords": "",
+      "h1": "Compresser Image à 20KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 20Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des photos sous le seuil de 20KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos fichiers sans dépasser la limite de 20KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 20Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 20Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 20Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 20Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-image-to-30kb": {
+      "title": "Compresser Image à 30KB en Ligne | Sans Téléchargement",
+      "desc": "Compressez vos images à moins de 30KB gratuitement en ligne. Optimisation locale et ultra-rapide de JPG, PNG et WEBP.",
+      "keywords": "",
+      "h1": "Compresser Image à 30KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 30Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des photos sous le seuil de 30KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos fichiers sans dépasser la limite de 30KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 30Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 30Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 30Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 30Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-image-to-50kb": {
+      "title": "Compresser Image à 50KB | Image Lab Converter",
+      "desc": "Réduisez vos photos sous les 50KB gratuitement en ligne. Sécurisé, rapide et 100% côté client.",
+      "keywords": "",
+      "h1": "Compresser Image à 50KB",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 50Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Réduire efficacement les photos sous 50KB</h2>\n      <p>Atteindre un fichier de moins de 50KB nécessite un compresseur performant. Notre algorithme réduit l'encombrement sans détruire l'image.</p>\n      <p>Toutes les manipulations s'effectuent directement dans le navigateur.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 50Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 50Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 50Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 50Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-image-to-100kb": {
+      "title": "Compresser Image à 100KB | Image Lab Converter",
+      "desc": "Compressez vos images à moins de 100KB gratuitement en ligne. Optimisation locale et ultra-rapide.",
+      "keywords": "",
+      "h1": "Compresser Image à 100KB",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 100Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des photos sous le seuil de 100KB</h2>\n      <p>Notre optimiseur calcule précisément les paramètres de qualité pour réduire vos fichiers sans dépasser la limite de 100KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 100Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 100Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 100Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 100Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-image-to-200kb": {
+      "title": "Compresser Image à 200KB en Ligne | Sans Téléchargement",
+      "desc": "Compressez vos images à moins de 200KB gratuitement en ligne. Optimisation locale et ultra-rapide de JPG, PNG et WEBP.",
+      "keywords": "",
+      "h1": "Compresser Image à 200KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 200Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des photos sous le seuil de 200KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos fichiers sans dépasser la limite de 200KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 200Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 200Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 200Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 200Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-image-to-500kb": {
+      "title": "Compresser Image à 500KB en Ligne | Sans Téléchargement",
+      "desc": "Compressez vos images à moins de 500KB gratuitement en ligne. Optimisation locale et ultra-rapide de JPG, PNG et WEBP.",
+      "keywords": "",
+      "h1": "Compresser Image à 500KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 500Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des photos sous le seuil de 500KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos fichiers sans dépasser la limite de 500KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un image à 500Ko ?",
+          "a": "Téléversez votre image dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 500Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 500Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 500Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-jpg-to-100kb": {
+      "title": "Compresser JPG à 100KB en Ligne | Sans Serveur",
+      "desc": "Compressez vos JPG à moins de 100KB gratuitement en ligne. Optimisation locale et ultra-rapide.",
+      "keywords": "",
+      "h1": "Compresser JPG à 100KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 100Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des fichiers JPG sous le seuil de 100KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos JPG sans dépasser la limite de 100KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un JPG à 100Ko ?",
+          "a": "Téléversez votre JPG dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 100Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 100Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 100Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-jpeg-to-100kb": {
+      "title": "Compresser JPEG à 100KB en Ligne | Sans Serveur",
+      "desc": "Compressez vos JPEG à moins de 100KB gratuitement en ligne. Optimisation locale et ultra-rapide.",
+      "keywords": "",
+      "h1": "Compresser JPEG à 100KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 100Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des fichiers JPEG sous le seuil de 100KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos JPEG sans dépasser la limite de 100KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un JPEG à 100Ko ?",
+          "a": "Téléversez votre JPEG dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 100Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 100Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 100Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    },
+    "compress-png-to-100kb": {
+      "title": "Compresser PNG à 100KB en Ligne | Sans Serveur",
+      "desc": "Compressez vos PNG à moins de 100KB gratuitement en ligne. Optimisation locale et ultra-rapide.",
+      "keywords": "",
+      "h1": "Compresser PNG à 100KB en Ligne",
+      "sub": "",
+      "dz_h2": "Déposez les images ici pour compresser à moins de 100Ko",
+      "dz_p": "Prend en charge JPG, PNG, WebP, HEIC, SVG, AVIF et TIFF",
+      "btn_local": "Sélectionner des fichiers",
+      "cta": "Compresser les images",
+      "dl_cta": "Télécharger les compressées",
+      "tabs": [],
+      "article_html": "<h2>Comment optimiser des fichiers PNG sous le seuil de 100KB</h2>\n      <p>Notre outil calcule précisément les paramètres de qualité pour réduire vos PNG sans dépasser la limite de 100KB.</p>\n      <p>Tout le processus est client-side, gardant vos documents personnels à l'abri du réseau.</p>",
+      "faqs": [
+        {
+          "q": "Comment compresser un PNG à 100Ko ?",
+          "a": "Téléversez votre PNG dans notre compresseur local. Le moteur côté client optimisera automatiquement la résolution et la qualité sous la limite de 100Ko."
+        },
+        {
+          "q": "Puis-je compresser un PNG à 100Ko sans perte de qualité ?",
+          "a": "Compresser à exactement 100Ko nécessite une compression avec perte. Notre outil utilise une sérialisation canvas intelligente pour minimiser la perte visuelle."
+        },
+        {
+          "q": "Mes images sont-elles téléversées sur un serveur ?",
+          "a": "Absolument pas. Notre compresseur fonctionne à 100% localement dans votre navigateur. Vos photos ne quittent jamais votre appareil."
+        },
+        {
+          "q": "Puis-je compresser des images hors ligne ?",
+          "a": "Oui ! Comme tout le traitement se fait côté client, l'outil fonctionne entièrement hors ligne après le chargement initial de la page."
+        },
+        {
+          "q": "Est-ce que cela fonctionne sur les téléphones portables ?",
+          "a": "Oui, il fonctionne parfaitement sur Android, iPhone (y compris HEIC) et tablettes directement dans votre navigateur mobile."
+        },
+        {
+          "q": "Puis-je compresser plusieurs images à la fois ?",
+          "a": "Oui, notre outil prend en charge la compression par lots. Glissez-déposez plusieurs fichiers pour les optimiser en une seule fois."
+        },
+        {
+          "q": "Quels formats d'image sont pris en charge ?",
+          "a": "Nous prenons en charge les formats JPG, JPEG, PNG, WEBP, HEIC et TIFF. Les fichiers HEIC ou TIFF sont automatiquement convertis."
+        }
+      ]
+    }
+  },
+  "og_image_alt": "Image Lab Converter — Convertisseur d'images gratuit, privé et local"
+}

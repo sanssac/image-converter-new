@@ -1,0 +1,1362 @@
+{
+  "lang_name": "English",
+  "og_locale": "en_US",
+  "all_tools": "All Tools",
+  "blog": "Blog",
+  "new_badge": "NEW",
+  "toggle_menu": "Toggle Menu",
+  "close_menu": "Close Menu",
+  "mobile_nav_label": "Mobile Navigation",
+  "nav_categories": {
+    "popular": "Popular Converters",
+    "advanced": "Advanced Formats",
+    "nextgen": "Next-Gen Formats",
+    "tools": "Tools & Filters"
+  },
+  "mega_items": {
+    "": [
+      "Multi-Format",
+      "Any format to any format"
+    ],
+    "jpg-to-png": [
+      "JPG → PNG",
+      "Lossless with transparency"
+    ],
+    "png-to-jpg": [
+      "PNG → JPG",
+      "Smaller file size"
+    ],
+    "webp-to-jpg": [
+      "WebP → JPG",
+      "Universal compatibility"
+    ],
+    "jpeg-to-webp": [
+      "JPEG → WebP",
+      "Modern web format"
+    ],
+    "png-to-webp": [
+      "PNG → WebP",
+      "Modern web format"
+    ],
+    "svg-to-png": [
+      "SVG → PNG",
+      "Rasterize vectors"
+    ],
+    "svg-to-jpg": [
+      "SVG → JPG",
+      "Vector to photo format"
+    ],
+    "heic-to-jpg": [
+      "HEIC → JPG",
+      "iPhone photos support"
+    ],
+    "png-to-ico": [
+      "PNG → ICO",
+      "Favicon generator"
+    ],
+    "webp-to-png": [
+      "WebP → PNG",
+      "Lossless from WebP"
+    ],
+    "jpg-to-avif": [
+      "JPG → AVIF",
+      "Ultra-small files"
+    ],
+    "png-to-avif": [
+      "PNG → AVIF",
+      "Next-gen compression"
+    ],
+    "tiff-to-jpg": [
+      "TIFF → JPG",
+      "Convert Tagged Image files"
+    ],
+    "jpg-to-tiff": [
+      "JPG → TIFF",
+      "Create raster images"
+    ],
+    "avif-to-jpg": [
+      "AVIF → JPG",
+      "Universal compatibility"
+    ],
+    "avif-to-png": [
+      "AVIF → PNG",
+      "Lossless with transparency"
+    ],
+    "resize-image": [
+      "Resize Image",
+      "Change dimensions"
+    ],
+    "crop-image": [
+      "Crop Image",
+      "Custom aspect ratio crop"
+    ],
+    "watermark-image": [
+      "Watermark",
+      "Add text overlays"
+    ],
+    "photo-to-black-and-white": [
+      "Black & White",
+      "Grayscale photo filter"
+    ],
+    "jpg-to-pdf": [
+      "JPG to PDF",
+      "Document compiler"
+    ],
+    "compress-image": [
+      "Compress",
+      "Auto quality optimizer"
+    ]
+  },
+  "capsule": {
+    "fast": "Fast",
+    "private": "100% Private",
+    "unlimited": "Unlimited"
+  },
+  "trust_badge": "100% secure — images never leave your device",
+  "footer": {
+    "tagline": "100% private, client-side online image conversion, compression, and editing suite. Your photos and documents never leave your device.",
+    "pill": "100% Client-Side & Private",
+    "company": "Company & Legal",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copy": "© 2026 Image Lab Converter. All rights reserved. Zero server uploads.",
+    "badge1": "Client-Side PWA",
+    "badge2": "HTML5 Canvas Engine",
+    "ad_preferences": "Cookie / Ad Preferences"
+  },
+  "common": {
+    "upload_aria": "Upload image files",
+    "progress_aria": "Conversion progress",
+    "copy_to_clipboard": "Copy image to clipboard",
+    "cancel": "Cancel",
+    "result_success": "Converted successfully!",
+    "result_success_compress": "Compressed successfully!",
+    "related_heading": "Related Free Tools",
+    "faq_heading": "Frequently Asked Questions",
+    "switch_to": "Switch to {target}",
+    "to_jpg": "To JPG",
+    "to_png": "To PNG",
+    "to_webp": "To WEBP",
+    "to_tiff": "To TIFF",
+    "more_formats_aria": "More Formats",
+    "more_formats_placeholder": "More...",
+    "to_avif": "To AVIF",
+    "to_ico": "To ICO",
+    "converting_to": "Converting to {fmt}",
+    "convert_to": "Convert to {fmt}",
+    "download": "Download",
+    "download_fmt": "Download {fmt}",
+    "drop_fmt": "Drop {fmt} images here",
+    "supports_all": "Supports JPG, PNG, WebP, HEIC, SVG, AVIF, and TIFF",
+    "select_files": "Select Files",
+    "select_file": "Select File",
+    "quality_label": "Quality",
+    "pdf_orientation_label": "Page Orientation",
+    "orientation_auto": "Auto (Match image)",
+    "orientation_portrait": "Portrait",
+    "orientation_landscape": "Landscape"
+  },
+  "compress_panel": {
+    "heading": "Target Maximum File Size",
+    "under_kb": "Under {n} KB",
+    "under_1mb": "Under 1 MB",
+    "custom": "Custom",
+    "placeholder": "e.g. 150",
+    "size_aria": "Target file size value",
+    "unit_aria": "Target file size unit",
+    "helper": "The compressor will iteratively adjust format optimizations and intelligently scale down dimensions to strictly meet your target size.",
+    "drop_bloated": "Drop images here to compress",
+    "drop_target": "Drop images here to compress under {size}KB",
+    "cta": "Compress Images",
+    "dl_cta": "Download Compressed"
+  },
+  "resize_panel": {
+    "heading": "Target Dimensions",
+    "presets_label": "Quick Scale Presets",
+    "width_label": "Width (px)",
+    "height_label": "Height (px)",
+    "placeholder": "e.g. 1080",
+    "maintain_ratio": "Maintain aspect ratio (enter one value to auto-calculate the other)"
+  },
+  "crop_panel": {
+    "heading": "Aspect Ratio & Crop Framing",
+    "ratio_label": "Select Aspect Ratio",
+    "ratios": {
+      "1:1": "1:1 Square (Avatar, Instagram Feed)",
+      "16:9": "16:9 Widescreen (YouTube, Presentation)",
+      "4:3": "4:3 Standard Photo",
+      "9:16": "9:16 Vertical Story (Reels, Shorts, TikTok)",
+      "3:2": "3:2 Classic DSLR",
+      "custom": "Custom Pixel Coordinates (X, Y, W, H)"
+    },
+    "x_label": "X (px)",
+    "y_label": "Y (px)",
+    "w_label": "Width (px)",
+    "h_label": "Height (px)",
+    "auto_placeholder": "Auto"
+  },
+  "watermark_panel": {
+    "heading": "Watermark Settings",
+    "text_label": "Watermark Text (Leave empty for none)",
+    "text_placeholder": "© 2026 Your Name",
+    "size_label": "Text Size (px)",
+    "pos_label": "Position",
+    "positions": {
+      "bottom-right": "Bottom Right",
+      "bottom-left": "Bottom Left",
+      "top-right": "Top Right",
+      "top-left": "Top Left",
+      "center": "Center"
+    }
+  },
+  "howto": {
+    "convert_title": "How to convert images online",
+    "compress_title": "How to compress images online",
+    "step1_name": "Upload Images",
+    "step1_text": "Drag and drop your files into the upload area or click select to browse from your device.",
+    "step2_convert_name": "Select Output Format",
+    "step2_convert_text": "Select your desired output format from the tabs (e.g. JPG, PNG, WEBP, AVIF).",
+    "step2_compress_name": "Select Target Size",
+    "step2_compress_text": "Choose a target size preset (e.g. under 50KB, 100KB) or input a custom limit.",
+    "step3_name": "Download Output",
+    "step3_text": "Click the action button and download your processed files instantly."
+  },
+  "related_labels": {
+    "": "Convert Multiple Formats",
+    "jpg-to-png": "Convert JPG to PNG",
+    "png-to-jpg": "Convert PNG to JPG",
+    "webp-to-jpg": "Convert WebP to JPG",
+    "webp-to-png": "Convert WebP to PNG",
+    "jpeg-to-webp": "Convert JPEG to WebP",
+    "png-to-webp": "Convert PNG to WebP",
+    "jpg-to-avif": "Convert JPG to AVIF",
+    "png-to-avif": "Convert PNG to AVIF",
+    "avif-to-jpg": "Convert AVIF to JPG",
+    "avif-to-png": "Convert AVIF to PNG",
+    "heic-to-jpg": "Convert HEIC to JPG",
+    "png-to-ico": "Convert PNG to ICO",
+    "svg-to-jpg": "Convert SVG to JPG",
+    "svg-to-png": "Convert SVG to PNG",
+    "tiff-to-jpg": "Convert TIFF to JPG",
+    "jpg-to-tiff": "Convert JPG to TIFF",
+    "resize-image": "Resize Images",
+    "crop-image": "Crop Image",
+    "watermark-image": "Watermark Images",
+    "photo-to-black-and-white": "Photo to Black & White",
+    "jpg-to-pdf": "Convert JPG to PDF",
+    "compress-image": "Compress Image (Custom Size)",
+    "compress-image-to-10kb": "Compress Image to 10KB",
+    "compress-image-to-20kb": "Compress Image to 20KB",
+    "compress-image-to-30kb": "Compress Image to 30KB",
+    "compress-image-to-50kb": "Compress Image to 50KB",
+    "compress-image-to-100kb": "Compress Image to 100KB",
+    "compress-image-to-200kb": "Compress Image to 200KB",
+    "compress-image-to-500kb": "Compress Image to 500KB",
+    "compress-jpg-to-100kb": "Compress JPG to 100KB",
+    "compress-jpeg-to-100kb": "Compress JPEG to 100KB",
+    "compress-png-to-100kb": "Compress PNG to 100KB"
+  },
+  "tools": {
+    "": {
+      "title": "Image Lab Converter – Free Private Online Image Converter",
+      "desc": "Quickly convert WEBP, HEIC, PNG, JPG, AVIF, SVG, TIFF, ICO, and PDF online. Free, unmetered, absolutely private batch processing. Your files never leave your device.",
+      "keywords": "image converter, batch image processing, convert webp to jpg, convert heic to jpg, image to png, secure image conversion, free browser image tool",
+      "h1": "Image Lab Converter",
+      "sub": "Our converter processes your image files directly in your browser. We support PNG, JPG, GIF, WEBP and HEIC. You can seamlessly control image resolution, quality and file size.",
+      "dz_h2": "Select your file here to get started",
+      "dz_p": "or drop your file here.",
+      "btn_local": "Select File",
+      "cta": "Convert Images",
+      "dl_cta": "Download",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "To JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "To PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "To WEBP"
+        },
+        {
+          "target": "image/tiff",
+          "text": "To TIFF"
+        }
+      ],
+      "article_html": "<h2>Fast &amp; Secure Batch Image Conversion</h2>\n      <p>Welcome to the ultimate <strong>free image converter online</strong>. In today's digital landscape, optimizing your images is crucial for website performance, storage efficiency, and quality retention. Whether you're a web developer looking to convert heavy JPGs into next-generation WebP files, a photographer adjusting RAW or HEIC files to standard JPEGs, or simply someone trying to reduce file sizes, our tool provides unparalleled speed and precision.</p>\n      <p>Unlike other cloud-based services that force you to wait in line, put you behind paywalls, or secretly compress your photos, our advanced converter uses HTML5 client-side technology. This means your files are processed directly on your computer or mobile device. Not a single byte of your data is transmitted over the internet or saved to external servers. It is the perfect solution for handling sensitive documents, private family photos, or proprietary corporate assets.</p>\n      <p>Experience blazing fast, absolutely private, and unmetered batch conversion. We support everything from PNG, JPG, and WEBP, to specialized formats like HEIC. Simply drag and drop your files into our converter, choose your desired output, and instantly download the optimized results in seconds.</p>",
+      "faqs": [
+        {
+          "q": "Is this online image converter completely free?",
+          "a": "Yes, Image Lab Converter is 100% free with no file size limits, no daily caps, no registration, and no watermarks."
+        },
+        {
+          "q": "Are my images secure and private?",
+          "a": "Absolutely. Our converter runs 100% client-side inside your browser via HTML5 Canvas. Your images are never uploaded, transmitted, or saved to any external server, ensuring total privacy for sensitive documents and personal photos."
+        },
+        {
+          "q": "What image formats are supported?",
+          "a": "We support a comprehensive array of modern, popular, and vector image formats including JPG, PNG, WEBP, AVIF, SVG, HEIC (iPhone photos), TIFF, ICO (favicons), and PDF document compilation."
+        },
+        {
+          "q": "Does converting images reduce quality?",
+          "a": "No. When converting between lossless formats like PNG, WebP, or SVG, quality is fully preserved. When converting to JPEG or compressing images, you have precise control over quality and target file size."
+        },
+        {
+          "q": "How do I convert HEIC photos from iPhone without quality loss?",
+          "a": "Simply drag and drop your Apple .heic files directly into Image Lab Converter. Our built-in decoder decodes the full-resolution photo client-side and outputs high-quality JPG or PNG files instantly on Windows, Mac, or Android."
+        },
+        {
+          "q": "Can I convert multiple files in batch and download them as a ZIP?",
+          "a": "Yes. You can select or drop multiple images at once. Once converted, you can download them individually or compile all processed images into a single ZIP archive or PDF document with one click."
+        }
+      ]
+    },
+    "avif-to-png": {
+      "title": "Convert AVIF to PNG Online Free — Image Lab Converter",
+      "desc": "Convert AVIF images to lossless transparent PNG online for free. Extract graphics, logos, and photos with 100% fidelity. Safe browser conversion.",
+      "keywords": "",
+      "h1": "Convert AVIF to PNG Online Free",
+      "sub": "",
+      "dz_h2": "Drop AVIF images here",
+      "dz_p": "Supports all major raster and vector image formats",
+      "btn_local": "Device",
+      "cta": "Convert to PNG",
+      "dl_cta": "Download PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Converting to PNG"
+        }
+      ],
+      "article_html": "<h2>Lossless AVIF to PNG Conversion</h2>\n      <p><strong>PNG</strong> is the gold standard for screenshots, icons, product cutouts, diagrams, and web graphics that rely on razor-sharp edges or transparent backgrounds. Converting <strong>AVIF to PNG</strong> lets you edit and share modern AVIF assets inside older design tools, presentation decks, and office apps without introducing JPEG compression artifacts.</p>\n      <h3>Preserving Alpha Transparency and Fine Detail</h3>\n      <p>Unlike JPG, PNG is a lossless format with full alpha-channel support. Every semi-transparent shadow, soft feather, and crisp line in your AVIF image is transferred pixel-for-pixel into the output PNG. This makes it ideal for Figma, Photoshop, Canva, PowerPoint overlays, and print-ready artwork.</p>\n      <h3>When to Choose JPG Instead</h3>\n      <p>Because PNG stores image data losslessly, high-resolution photographs can become noticeably larger than the original AVIF file. For everyday camera photos, blog banners, or social media uploads where transparency is unnecessary, our <a href=\"/avif-to-jpg\">AVIF to JPG converter</a> will produce much smaller files while maintaining great visual clarity.</p>\n      <h3>Fast, Private Batch Processing</h3>\n      <p>Every conversion runs entirely client-side inside your browser—no uploads, no account sign-up, and no daily file limits. Drag in one image or a whole batch, convert in seconds, and download individual PNGs or a convenient ZIP archive. Need a specific pixel dimension afterward? Open the output in our <a href=\"/resize-image\">image resizer</a>.</p>",
+      "faqs": [
+        {
+          "q": "Does AVIF to PNG keep transparent backgrounds?",
+          "a": "Yes. PNG fully supports alpha transparency, so transparent and semi-transparent areas from your AVIF file are preserved accurately."
+        },
+        {
+          "q": "Why is the converted PNG larger than the AVIF?",
+          "a": "AVIF uses lossy or high-efficiency AV1 compression, whereas PNG stores lossless pixel data. Larger file sizes are normal for lossless exports, especially on detailed photos."
+        },
+        {
+          "q": "Is it safe to convert private screenshots or design assets?",
+          "a": "Yes. Conversion runs 100% locally in your browser with zero server uploads, making it safe for confidential work files."
+        },
+        {
+          "q": "Can I convert multiple AVIF files to PNG in one batch?",
+          "a": "Yes. Drop multiple AVIF files into the converter to process them together and download everything in one click."
+        }
+      ]
+    },
+    "png-to-webp": {
+      "title": "Convert PNG to WebP Online Free — Image Lab Converter",
+      "desc": "Convert PNG images to WebP online for free. Reduce file size by up to 80% with transparent background support. Fast client-side browser conversion.",
+      "keywords": "",
+      "h1": "Convert PNG to WebP Online Free",
+      "sub": "",
+      "dz_h2": "Drop PNG images here",
+      "dz_p": "Supports all major raster and vector image formats",
+      "btn_local": "Device",
+      "cta": "Convert to WebP",
+      "dl_cta": "Download WebP",
+      "tabs": [
+        {
+          "target": "image/webp",
+          "text": "Converting to WebP"
+        }
+      ],
+      "article_html": "<h2>How to Convert PNG to WebP Online Securely</h2>\n      <p>Converting PNG images to modern WebP is one of the highest-leverage optimizations for web performance. WebP offers state-of-the-art compression algorithm that preserves full alpha transparency while slashing file sizes by 40% to 80% compared to standard PNGs.</p>",
+      "faqs": [
+        {
+          "q": "Does WebP support transparency like PNG?",
+          "a": "Yes! WebP has native 8-bit alpha channel transparency support just like PNG 24/32, but compresses with far superior algorithms."
+        },
+        {
+          "q": "Are my images uploaded to any server?",
+          "a": "No. All processing happens 100% locally in your web browser. Your private assets never touch any cloud server."
+        }
+      ]
+    },
+    "avif-to-jpg": {
+      "title": "Convert AVIF to JPG Online Free — Image Lab Converter",
+      "desc": "Convert AVIF images to universal JPG format online for free. Maximum compatibility for photo editors, printers, and legacy devices. 100% private.",
+      "keywords": "",
+      "h1": "Convert AVIF to JPG Online Free",
+      "sub": "",
+      "dz_h2": "Drop AVIF images here",
+      "dz_p": "Supports all major raster and vector image formats",
+      "btn_local": "Device",
+      "cta": "Convert to JPG",
+      "dl_cta": "Download JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Converting to JPG"
+        }
+      ],
+      "article_html": "<h2>Why Convert AVIF to JPG?</h2>\n      <p>AVIF (AV1 Image File Format) delivers impressive compression on modern browsers, but many desktop editors, email clients, CMS uploaders, and government portals still reject <code>.avif</code> files. Converting <strong>AVIF to JPG</strong> immediately turns next-generation web images into the most widely supported photo format on Earth.</p>\n      <h3>When JPG Is the Better Choice</h3>\n      <p>Choose JPG whenever you need guaranteed compatibility across Windows Photo Viewer, Microsoft Word, PowerPoint, older macOS versions, messaging apps, and online application forms. If your image contains sharp UI text, logos, or a transparent background, use our <a href=\"/avif-to-png\">AVIF to PNG converter</a> instead to preserve crisp edges and alpha transparency.</p>\n      <h3>How Local Browser Conversion Works</h3>\n      <p>Image Lab Converter decodes your AVIF files directly inside your browser using native Canvas rendering and encodes clean, universally readable JPEGs. Because nothing is ever uploaded to a remote server, sensitive scans, client assets, and personal photos remain 100% private on your device.</p>\n      <h3>Tips for Best Results</h3>\n      <p>You can drop multiple AVIF files at once to batch-convert an entire folder and download them together as a ZIP archive. Transparent regions in an AVIF image are automatically flattened onto a solid white background during JPG encoding so images look clean in documents and print layouts. After converting, if a portal enforces a strict upload limit, run the output through our <a href=\"/compress-image\">image compressor</a> to hit 50KB, 100KB, or any custom size.</p>",
+      "faqs": [
+        {
+          "q": "Does converting AVIF to JPG preserve transparency?",
+          "a": "No. The JPG format does not support alpha transparency, so transparent pixels are filled with a clean white background. Use AVIF to PNG if you need transparency kept intact."
+        },
+        {
+          "q": "Are my AVIF images uploaded to a server?",
+          "a": "No. All decoding and encoding happen 100% locally inside your web browser. Your files never leave your device."
+        },
+        {
+          "q": "Can I convert multiple AVIF files at once?",
+          "a": "Yes. Select or drag in multiple AVIF images to batch-convert them in one click and download all resulting JPGs in a single ZIP file."
+        },
+        {
+          "q": "Why does my JPG file look slightly larger than the original AVIF?",
+          "a": "AVIF uses more aggressive AV1 compression than JPEG. A high-compatibility JPG is typically slightly larger, which is normal and ensures every app and website can open it."
+        }
+      ]
+    },
+    "jpg-to-png": {
+      "title": "Convert JPG to PNG Online Free | Image Lab Converter",
+      "desc": "Quickly convert JPG/JPEG images to PNG with transparent background support. Free, secure, client-side browser conversion.",
+      "keywords": "jpg to png, convert jpg to png, jpeg to png, transparent png converter, free online image converter",
+      "h1": "Convert JPG to PNG Online Free",
+      "sub": "",
+      "dz_h2": "Drop JPG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to PNG",
+      "dl_cta": "Download PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Converting to PNG"
+        }
+      ],
+      "article_html": "<h2>How to Convert JPG to PNG Online Securely</h2>\n      <p>Converting a JPEG (JPG) image to a PNG is one of the most common web operations, usually required when you need to preserve intricate details without lossy artifacts, or when you are preparing assets that may eventually require transparent backgrounds.</p>\n      <h3>Why convert JPG to PNG?</h3>\n      <p>JPG relies on lossy compression. Every time you save a JPG, it loses a fractional amount of quality. PNG, on the other hand, is a lossless format. While it doesn't miraculously restore lost data from your JPG, saving an image as a PNG prevents any further deterioration. It is also the web standard for images that require transparency, making it a critical format for logos, web UI components, and digital illustrations.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. Many online converters force you to upload your personal photos to their servers, where they might be stored and processed via backend APIs. This tool runs <strong>100% inside your browser</strong> using HTML5 technologies. Your image data never leaves your device, guaranteeing absolute privacy. This is particularly important for sensitive documents, personal photographs, and unreleased business assets.</p>\n      <p>If you find that your resulting PNG file is too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to safely reduce its footprint while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "Does converting JPG to PNG improve quality?",
+          "a": "No. A PNG cannot recover data previously discarded by JPG compression, but it prevents any further quality loss."
+        },
+        {
+          "q": "Can I convert multiple JPGs to PNG at once?",
+          "a": "Yes, our converter supports bulk batch conversion. Simply drag and drop multiple JPG files, and download them all as PNGs instantly."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "png-to-jpg": {
+      "title": "Convert PNG to JPG Online Free | Image Lab Converter",
+      "desc": "Quickly convert PNG images to JPG/JPEG. Flatten transparent layers automatically. Free, secure, client-side browser conversion.",
+      "keywords": "",
+      "h1": "Convert PNG to JPG Online Free",
+      "sub": "",
+      "dz_h2": "Drop PNG images here",
+      "dz_p": "",
+      "btn_local": "Device",
+      "cta": "Convert to JPG",
+      "dl_cta": "Download JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Converting to JPG"
+        }
+      ],
+      "article_html": "<h2>Convert PNG to JPG Seamlessly</h2>\n      <p>If you have screenshots, web designs, or high-resolution graphics natively saved as PNG files, you may quickly realize they consume massive amounts of disk space. PNG is an incredible, lossless format perfectly suited for images requiring transparency or crisp typography. However, for standard photographs or general web publishing, converting them to JPG is the quickest way to reduce your file size drastically and improve page load speeds.</p>\n      <h3>What happens to PNG transparency?</h3>\n      <p>Because the JPG (or JPEG) format fundamentally does not support an alpha-channel (transparency), saving a transparent PNG as a JPG usually results in an ugly black background if not handled correctly. Our advanced client-side tool gracefully intercepts any transparent sections and naturally flattens them against a crisp white background before executing the JPG compression sequence. This ensures your intended subjects pop beautifully without clashing colors.</p>\n      <h3>How Secure is This Converter?</h3>\n      <p>Most free online converters force you to upload your files to expensive backend servers, putting your privacy at risk. This converter leverages cutting-edge HTML5 APIs to convert your images entirely within your own browser. Your files, whether they are sensitive business documents or personal photos, never leave your device.</p>",
+      "faqs": [
+        {
+          "q": "How does converting PNG to JPG reduce file size?",
+          "a": "PNG is a lossless format designed to keep every pixel exact, which creates large files. JPG uses lossy compression to discard unnecessary data, greatly reducing file size while keeping the image looking similar to the human eye."
+        },
+        {
+          "q": "What happens to the transparent background of my PNG?",
+          "a": "JPG does not support transparency. Our converter automatically replaces transparent areas with a solid white background to ensure your image still looks great."
+        },
+        {
+          "q": "Is my data completely secure?",
+          "a": "Yes, 100%. Our tool runs in your browser, meaning your PNG images never leave your local device and are never uploaded to a cloud server."
+        }
+      ]
+    },
+    "webp-to-jpg": {
+      "title": "Convert WebP to JPG Online Free | Image Lab Converter",
+      "desc": "Instantly convert WebP images to universally compatible JPG format. Free, unlimited, 100% private — runs entirely in your browser, no uploads needed.",
+      "keywords": "webp to jpg, convert webp, webp to jpeg, webp converter, free image converter",
+      "h1": "Convert WebP to JPG Online Free",
+      "sub": "",
+      "dz_h2": "Drop WEBP files here",
+      "dz_p": "Also accepts JPG, PNG, HEIC and more",
+      "btn_local": "Device",
+      "cta": "Convert to JPG",
+      "dl_cta": "Download JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "WEBP → JPG Mode"
+        }
+      ],
+      "article_html": "<h2>Restore Compatibility with WebP to JPG</h2>\n      <p>WebP is Google's next-generation image format, heavily used across the internet to save bandwidth. Unfortunately, many older applications, desktop software, and CMS platforms do not yet recognize <code>.webp</code> files. Converting them back to JPG ensures 100% compatibility across all digital devices and platforms.</p>\n      <h3>Why Convert WebP to JPG?</h3>\n      <p>While WebP offers smaller file sizes, JPG remains the most universally supported image format. Convert WebP to JPG when you need to email photos, upload to platforms that don't support WebP, or edit in software like older Photoshop versions.</p>",
+      "faqs": [
+        {
+          "q": "Why convert WebP to JPG?",
+          "a": "WebP is not supported by older software and some platforms. Converting to JPG ensures universal compatibility across all devices and apps."
+        },
+        {
+          "q": "Does converting WebP to JPG lose quality?",
+          "a": "A small amount of quality may be lost due to JPG's lossy compression, but at normal quality settings the difference is invisible to the human eye."
+        },
+        {
+          "q": "Is this tool safe to use?",
+          "a": "Yes. All conversion happens inside your browser. Your images never leave your device and are never uploaded to any server."
+        }
+      ]
+    },
+    "webp-to-png": {
+      "title": "Convert WebP to PNG Online Free | Image Lab Converter",
+      "desc": "Quickly convert WebP images to PNG with transparent background support. Free, secure, client-side browser conversion.",
+      "keywords": "webp to png, convert webp to png, webp to transparent png, free online image converter",
+      "h1": "Convert WebP to PNG Online Free",
+      "sub": "",
+      "dz_h2": "Drop WebP images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to PNG",
+      "dl_cta": "Download PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Converting to PNG"
+        }
+      ],
+      "article_html": "<h2>How to Convert WebP to PNG Online Securely</h2>\n      <p>Converting a WebP image to a PNG is a common requirement when you need to ensure maximum compatibility across all browsers and image editors, or when you need to extract layers and transparency without the specialized compression of the WebP format.</p>\n      <h3>Why convert WebP to PNG?</h3>\n      <p>While WebP offers excellent compression and transparency, PNG remains the definitive standard for lossless image storage and wide-platform compatibility. Converting to PNG is ideal for designers who need to work on assets in legacy software or developers who require a format that guarantees 100% fidelity without the risk of artifacts during further editing.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. Many online converters force you to upload your personal photos to their servers. This tool runs <strong>100% inside your browser</strong>. Your image data never leaves your device, guaranteeing absolute privacy. This is critical for sensitive documents, personal photographs, and proprietary business assets.</p>\n      <p>If you find that your resulting PNG file is too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to safely reduce its footprint while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "Does converting WebP to PNG lose quality?",
+          "a": "No. Since PNG is a lossless format, it preserves the exact pixel data from your WebP file. However, it will not improve the quality of an already heavily compressed image."
+        },
+        {
+          "q": "Can I convert multiple WebP files to PNG at once?",
+          "a": "Yes, our converter supports bulk batch conversion. Simply drag and drop multiple WebP files, and download them all as PNGs instantly (as a ZIP if there are many)."
+        },
+        {
+          "q": "Are the transparent backgrounds preserved?",
+          "a": "Absolutely. Our converter maintains the alpha channel (transparency) of your WebP images when converting to PNG."
+        }
+      ]
+    },
+    "jpeg-to-webp": {
+      "title": "Bulk Convert JPEG to WebP Online Free | No Size Limits",
+      "desc": "Quickly convert JPG/JPEG images to WebP for superior compression and faster web loading. Free, secure, client-side browser conversion.",
+      "keywords": "jpeg to webp, convert jpeg to webp, jpg to webp, next-gen image format, free online image converter",
+      "h1": "Batch Convert JPEG to WebP for Core Web Vitals",
+      "sub": "",
+      "dz_h2": "Drop JPEG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to WebP",
+      "dl_cta": "Download WebP",
+      "tabs": [
+        {
+          "target": "image/webp",
+          "text": "Converting to WebP"
+        }
+      ],
+      "article_html": "<h2>How to Batch Convert JPEG to WebP Online Securely</h2>\n      <p>WebP is a next-gen image format created by Google that provides superior lossless and lossy compression for images on the web. Using WebP, webmasters and developers can create smaller, richer images that make the web faster. Converting your heavy JPEGs to WebP is one of the most effective, highest-ROI ways to improve your website's Google PageSpeed Insights score and pass Core Web Vitals.</p>\n      <h3>Why WebP is Essential for SEO</h3>\n      <p>Search engines like Google prioritize fast-loading websites. Images often account for the majority of a webpage's downloaded bytes. By migrating from legacy formats like JPEG and PNG to next-gen formats like WebP or AVIF, you directly decrease load times, lower your Largest Contentful Paint (LCP) metric, and provide a snappier user experience. Better performance correlates strongly with higher organic search rankings.</p>\n      <h3>WebP vs JPEG: The Technical Benefits</h3>\n      <p>Compared to legacy JPEG files, WebP images are typically <strong>25% to 35% smaller</strong> in file size while maintaining mathematically comparable SSIM index quality. This massive reduction results in faster page loads, less bandwidth consumption, and lower server CDN costs. Furthermore, WebP natively supports alpha channel transparency (which JPEG lacks) and animation (which standard PNG lacks), making it the ultimate versatile format for modern web design.</p>\n      <h3>100% Client-Side Privacy: Is this tool safe?</h3>\n      <p>Yes. Unlike server-based converters that force you to upload your sensitive files to a remote cloud, our application utilizes modern WebAssembly and HTML5 File APIs to run <strong>100% inside your local browser</strong>. We never upload your images to our servers. Your CPU handles the entire conversion process locally, meaning your private photos, proprietary business assets, and client documents never leave your machine.</p>\n      <p>If you need to further reduce the size of your WebP files strictly for storage or email, try our <a href=\"/compress-image\">Compress Image</a> tool for aggressive targeted optimization.</p>",
+      "faqs": [
+        {
+          "q": "Will WebP images work on all browsers?",
+          "a": "Yes, all modern browsers (Chrome, Firefox, Edge, Safari, Opera) now natively support the WebP format. The vast majority of global web traffic today runs on WebP-compatible software."
+        },
+        {
+          "q": "Can I convert multiple JPEGs at once?",
+          "a": "Absolutely. Drag and drop any number of JPEG files, and our bulk converter will process them in parallel using multithreading. You can download the optimized WebP files individually or as a single bulk ZIP archive."
+        },
+        {
+          "q": "Does converting to WebP lose image quality?",
+          "a": "Our converter uses optimized perceptual settings to ensure the highest possible quality-to-size ratio. While converting from JPEG to WebP is technically a lossy process, the visual difference is almost never detectable by the human eye at our default 80% quality threshold."
+        },
+        {
+          "q": "Does WebP support transparency like PNG?",
+          "a": "Yes, unlike JPEG, WebP fully supports a lossless alpha channel for transparency. This makes it a perfect, significantly smaller replacement for heavy transparent PNG files on your website or app interface."
+        },
+        {
+          "q": "How to bulk convert images to WebP on Mac or Windows?",
+          "a": "You don't need to install any native software or command-line tools. Simply open this browser-based tool on macOS, Windows, or Linux, drag and drop all your image files at once, and they will be batch converted locally."
+        }
+      ]
+    },
+    "jpg-to-avif": {
+      "title": "Convert JPG to AVIF Online Free | Image Lab Converter",
+      "desc": "Quickly convert JPG/JPEG images to AVIF with transparent background support. Free, secure, client-side browser conversion.",
+      "keywords": "jpg to avif, convert jpg to avif, jpeg to avif, avif converter, free online image converter",
+      "h1": "Convert JPG to AVIF Online Free",
+      "sub": "",
+      "dz_h2": "Drop JPG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to AVIF",
+      "dl_cta": "Download AVIF",
+      "tabs": [
+        {
+          "target": "image/avif",
+          "text": "Converting to AVIF"
+        }
+      ],
+      "article_html": "<h2>How to Convert JPG to AVIF Online Securely</h2>\n      <p>Converting a JPEG (JPG) image to AVIF is one of the most efficient ways to optimize web assets. AVIF is a next-generation image format that offers superior compression and visual quality compared to traditional formats like JPG, allowing you to speed up your website's page load times dramatically.</p>\n      <h3>Why convert JPG to AVIF?</h3>\n      <p>JPG relies on older, lossy compression algorithms that often leave visual artifacts around sharp edges and text when highly compressed. AVIF, developed by the Alliance for Open Media (AOMedia), leverages advanced video coding technologies to achieve file sizes up to 50% smaller than JPEG at comparable quality levels. While converting a JPG to AVIF cannot restore data already lost to JPEG compression, it prevents any further quality deterioration and compresses the file size significantly.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. Many online converters force you to upload your personal photos to their backend servers. This tool runs <strong>100% inside your browser</strong> using client-side JavaScript APIs. Your original JPG images and generated AVIF assets never leave your device, ensuring absolute privacy and security.</p>\n      <p>If you find that your resulting AVIF file is still too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to safely reduce its footprint while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "Does converting JPG to AVIF improve quality?",
+          "a": "No. An AVIF cannot recover data previously discarded by JPG compression, but it prevents any further quality loss while drastically reducing the file size."
+        },
+        {
+          "q": "Can I convert multiple JPGs to AVIF at once?",
+          "a": "Yes, our converter supports bulk batch conversion. Simply drag and drop multiple JPG files, and download them all as AVIFs instantly."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "png-to-avif": {
+      "title": "Convert PNG to AVIF Online Free | Image Lab Converter",
+      "desc": "Quickly convert PNG images to AVIF with transparent background support. Free, secure, client-side browser conversion.",
+      "keywords": "png to avif, convert png to avif, png to avif converter, free online image converter",
+      "h1": "Convert PNG to AVIF Online Free",
+      "sub": "",
+      "dz_h2": "Drop PNG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to AVIF",
+      "dl_cta": "Download AVIF",
+      "tabs": [
+        {
+          "target": "image/avif",
+          "text": "Converting to AVIF"
+        }
+      ],
+      "article_html": "<h2>How to Convert PNG to AVIF Online Securely</h2>\n      <p>Converting a PNG image to AVIF is the absolute best way to optimize transparent graphics and UI elements for the modern web. AVIF supports alpha-channel transparency just like PNG does, but at a fraction of the file size, allowing you to optimize your pages without sacrificing visual detail.</p>\n      <h3>Why convert PNG to AVIF?</h3>\n      <p>PNG is a great lossless format, but its file sizes are often huge, especially for high-resolution graphics. AVIF combines the visual quality of PNG with advanced next-generation compression, preserving transparent alpha channels perfectly while shrinking file sizes by up to 70%. Converting your PNGs to AVIF is a simple step that yields massive page speed gains.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. This converter operates <strong>100% inside your browser</strong> using client-side JavaScript APIs. Your original PNG and generated AVIF assets never touch our servers, ensuring your visual assets and designs remain completely secure and private.</p>\n      <p>If you find that your resulting AVIF file is still too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to safely reduce its footprint while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "Does converting PNG to AVIF support transparency?",
+          "a": "Yes. AVIF fully preserves the transparency (alpha channel) of your original PNG, making it perfect for custom web logos and illustrations."
+        },
+        {
+          "q": "Can I convert multiple PNGs to AVIF at once?",
+          "a": "Yes, our tool supports full batch processing. Drag and drop multiple PNG files, convert them simultaneously, and download all AVIF results instantly."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "heic-to-jpg": {
+      "title": "Convert HEIC to JPG Online Free | Image Lab Converter",
+      "desc": "Instantly convert iPhone HEIC photos to JPG format. Free, 100% private, client-side HEIC conversion — no uploads needed, works on Windows & Android.",
+      "keywords": "heic to jpg, convert heic, heic to jpeg, iphone photo converter, free heic converter online",
+      "h1": "Convert HEIC to JPG Online Free",
+      "sub": "",
+      "dz_h2": "Drop HEIC images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to JPG",
+      "dl_cta": "Download JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Converting to JPG"
+        }
+      ],
+      "article_html": "<h2>How to Convert HEIC to JPG Online Securely</h2>\n      <p>HEIC (High Efficiency Image Container) is the default image format for modern iPhones and iPads. While it offers excellent compression and quality, it is not always compatible with Windows, Android, or certain web platforms. Converting HEIC to JPG is the most reliable way to ensure your photos can be viewed and edited by anyone, anywhere.</p>\n      <h3>Why convert HEIC to JPG?</h3>\n      <p>JPG is the most universally supported image format in the world. By converting your HEIC files to JPG, you eliminate \"file not supported\" errors when uploading to websites, sending via email, or opening in older photo editing software. Our converter preserves the metadata and visual quality of your original iPhone photos while ensuring they are ready for any device.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. This tool runs <strong>100% inside your browser</strong>. We do not upload your personal photos to any server. Your device handles the decoding and conversion locally, guaranteeing that your private memories stay private. This is the fastest and most secure way to handle batch HEIC conversion without installing bulky software.</p>\n      <p>If you need to convert your HEIC files to a lossless format with transparency, try our <a href=\"/webp-to-png\">WebP to PNG</a> tool instead, which also supports alpha channel preservation.</p>",
+      "faqs": [
+        {
+          "q": "Will I lose photo quality during conversion?",
+          "a": "Our converter uses high-quality settings to ensure that the visual difference between the original HEIC and the resulting JPG is virtually indistinguishable to the human eye."
+        },
+        {
+          "q": "Can I convert multiple HEIC photos at once?",
+          "a": "Yes! You can drag and drop dozens of HEIC files at once. They will be processed in a batch, and you can download them all as a single ZIP file."
+        },
+        {
+          "q": "Does this work on Windows?",
+          "a": "Absolutely. This tool brings HEIC support to Windows and Android browsers, allowing you to view and convert iPhone photos without needing additional codecs."
+        }
+      ]
+    },
+    "png-to-ico": {
+      "title": "Convert PNG to ICO Online Free | Image Lab Converter",
+      "desc": "Quickly convert PNG images to ICO (Favicon) with transparent background support. Free, secure, client-side browser conversion.",
+      "keywords": "jpg to png, convert jpg to png, png to ico, favicon converter, free online image converter",
+      "h1": "Convert PNG to ICO Online Free",
+      "sub": "",
+      "dz_h2": "Drop PNG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to ICO",
+      "dl_cta": "Download ICO",
+      "tabs": [
+        {
+          "target": "image/x-icon",
+          "text": "Converting to ICO"
+        }
+      ],
+      "article_html": "<h2>How to Convert PNG to ICO Online Securely</h2>\n      <p>An ICO file is a specialized container format most commonly used for website favicons. Creating a high-quality favicon is key to establishing a professional online presence. Since PNG is a lossless format that natively supports transparency (alpha channel), it is the perfect source image format to compile into an ICO file.</p>\n      <h3>Why convert PNG to ICO?</h3>\n      <p>Unlike standard image formats, a single ICO file can package multiple resolutions of the same image (such as 16x16, 32x32, and 48x48 pixels) within a single file container. Browsers and desktop shortcut menus automatically extract the appropriate resolution depending on where it's being displayed (e.g., in a tab bar, bookmark menu, or desktop shortcut). Converting a transparent PNG to ICO ensures your favicon looks sharp and professional at every resolution without pixelation.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. Many online converters force you to upload your images or brand assets to their backend servers. This tool runs <strong>100% inside your browser</strong> using HTML5 Canvas APIs. Your original PNG and generated ICO favicon never leave your device, guaranteeing absolute privacy and security for your intellectual property.</p>\n      <p>If you find that your source images are too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to optimize them before compilation.</p>",
+      "faqs": [
+        {
+          "q": "Does converting PNG to ICO support transparency?",
+          "a": "Yes. Our converter fully preserves the alpha channel (transparency) of your original PNG when converting to ICO, making it perfect for custom-shaped logos and icons."
+        },
+        {
+          "q": "What resolutions are compiled in the generated ICO?",
+          "a": "The output ICO file is generated as a multi-resolution container including standard favicon dimensions (16x16, 32x32, and 48x48 pixels) to ensure perfect rendering across all devices and browsers."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "svg-to-jpg": {
+      "title": "SVG to JPG – Convert SVG to JPG Online Free",
+      "desc": "Free SVG to JPG converter based on your browser. Rasterize and convert your vector illustrations into high-quality JPG images without uploading.",
+      "keywords": "svg to jpg, convert svg to jpg, svg to jpeg, free svg to jpg converter, convert svg to jpg online, rasterize vector, convert vector file",
+      "h1": "Convert SVG to JPG",
+      "sub": "Instantly convert your SVG vector graphics and paths to JPG image format. All conversion runs locally in your browser — your files never leave your device.",
+      "dz_h2": "Drop SVG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to JPG",
+      "dl_cta": "Download JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Converting to JPG"
+        }
+      ],
+      "article_html": "<h2>How to Convert SVG to JPG Online Securely</h2>\n      <p>Converting an SVG vector file to a JPG image is highly useful when you need to rasterize complex, scalable graphics into a universally compatible format. Since JPG is a pixel-based raster format, converting to JPG ensures your icons, logos, and vector illustrations can be viewed on any device or platform without requiring vector rendering support.</p>\n      <h2>Why convert SVG to JPG?</h2>\n      <p>SVG images are built using math formulas, meaning they scale perfectly without losing quality. However, they are not ideal for all platforms, as some email clients, social networks, and older browsers do not support SVG display. Converting SVG to JPG merges your vector shapes into a single rasterized image file. Since JPG does not support transparency, any transparent areas in your SVG will be rendered on a solid white background, creating a clean, universally compatible photo asset.</p>\n      <h2>Is this tool safe to use?</h2>\n      <p>Yes. This converter runs <strong>100% locally inside your web browser</strong> using HTML5 Canvas rendering engine. Your SVG files and rasterized JPGs are never sent to external servers, protecting your artwork and design assets.</p>\n      <p>If you find that your resulting JPG file is too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to safely reduce its footprint while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "Does converting SVG to JPG support transparency?",
+          "a": "No. The JPG format does not support transparency (alpha channels). When converting your SVG to JPG, any transparent background areas will automatically render as a solid white background."
+        },
+        {
+          "q": "Can I convert multiple SVGs to JPG at once?",
+          "a": "Yes, our tool supports full batch processing. Drag and drop multiple SVG files, convert them simultaneously, and download all JPG results instantly."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "svg-to-png": {
+      "title": "Convert SVG to PNG Online Free | Image Lab Converter",
+      "desc": "Quickly convert SVG images to PNG with transparent background support. Free, secure, client-side browser conversion.",
+      "keywords": "svg to png, convert svg to png, transparent png converter, free online image converter",
+      "h1": "Convert SVG to PNG Online Free",
+      "sub": "",
+      "dz_h2": "Drop SVG images here",
+      "dz_p": "Supports formats including JPG, WEBP, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to PNG",
+      "dl_cta": "Download PNG",
+      "tabs": [
+        {
+          "target": "image/png",
+          "text": "Converting to PNG"
+        }
+      ],
+      "article_html": "<h2>How to Convert SVG to PNG Online Securely</h2>\n      <p>Converting an SVG vector file to a PNG image is one of the most common web operations, usually required when you need to rasterize complex, scalable graphics into a universally compatible format. Since PNG is a pixel-based format that natively supports transparency (alpha channel), it is the perfect target format for exporting SVG designs, icons, and illustrations.</p>\n      <h3>Why convert SVG to PNG?</h3>\n      <p>SVG is a vector format, meaning it's based on math formulas and can scale infinitely without pixelation. However, web platforms, documents, and social media channels often require raster images like PNG to display correctly. Converting SVG to PNG rasterizes your vector graphics while preserving its transparent background (alpha channel), giving you a versatile, high-quality image asset compatible with any platform.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. This converter is 100% serverless and client-side, running directly in your web browser. Your SVG graphics and rasterized PNG results are never uploaded to any external servers, maintaining complete confidentiality for your work and custom vectors.</p>\n      <p>If you find that your resulting PNG file is too large, you might want to try our <a href=\"/compress-image\">Compress Image</a> tool to safely reduce its footprint while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "Does converting SVG to PNG support transparency?",
+          "a": "Yes. Our converter fully preserves the transparent backgrounds and alpha channels from your source SVG files in the output PNG."
+        },
+        {
+          "q": "Can I convert multiple SVGs to PNG at once?",
+          "a": "Yes, our tool supports full batch processing. Drag and drop multiple SVG files, convert them simultaneously, and download all PNG results instantly."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "tiff-to-jpg": {
+      "title": "Convert TIFF to JPG Online Free | Image Lab Converter",
+      "desc": "Instantly convert TIFF or TIF files to JPG format. Free, 100% private, client-side TIFF conversion — no uploads needed, works on any browser.",
+      "keywords": "tiff to jpg, convert tiff, tiff to jpeg, free tiff converter online",
+      "h1": "Convert TIFF to JPG Online Free",
+      "sub": "",
+      "dz_h2": "Drop TIFF images here",
+      "dz_p": "Supports formats including JPG, WEBP, PNG, TIFF, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to JPG",
+      "dl_cta": "Download JPG",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Converting to JPG"
+        }
+      ],
+      "article_html": "<h2>How to Convert TIFF to JPG Online Securely</h2>\n      <p>TIFF (Tagged Image File Format) is widely used in publishing, graphic design, and medical imaging due to its ability to store high-quality raster graphics. However, TIFF files are often extremely large and unsupported by web browsers or social media platforms. Converting TIFF to JPG is the easiest way to make these images easy to share and view on any device.</p>\n      <p>Our converter processes your images entirely in the browser using HTML5 technologies. Your files never touch a remote server, ensuring complete confidentiality for your private files and professional projects.</p>",
+      "faqs": [
+        {
+          "q": "Will I lose image quality during conversion?",
+          "a": "Converting a TIFF to a JPG uses lossy JPEG compression, which might slightly reduce quality in exchange for a significantly smaller file size. Our converter uses high-quality settings to ensure the visual difference is minimal."
+        },
+        {
+          "q": "Can I convert multiple TIFF files at once?",
+          "a": "Yes! You can drag and drop multiple TIFF files at once. They will be processed in a batch, and you can download them all as a single ZIP file."
+        },
+        {
+          "q": "Are my TIFF files uploaded to a server?",
+          "a": "No. This tool runs 100% inside your browser. All decoding and encoding happen locally on your device, ensuring complete privacy and security."
+        }
+      ]
+    },
+    "jpg-to-tiff": {
+      "title": "Convert JPG to TIFF Online Free | Image Lab Converter",
+      "desc": "Instantly convert JPG images to high-quality TIFF format. Free, secure, client-side browser conversion — perfect for print and publishing.",
+      "keywords": "jpg to tiff, convert jpg to tiff, jpeg to tiff, free online tiff converter",
+      "h1": "Convert JPG to TIFF Online Free",
+      "sub": "",
+      "dz_h2": "Drop JPG images here",
+      "dz_p": "Supports formats including JPG, WEBP, PNG, TIFF, HEIC",
+      "btn_local": "Device",
+      "cta": "Convert to TIFF",
+      "dl_cta": "Download TIFF",
+      "tabs": [
+        {
+          "target": "image/tiff",
+          "text": "Converting to TIFF"
+        }
+      ],
+      "article_html": "<h2>How to Convert JPG to TIFF Online Securely</h2>\n      <p>JPG is the most common format for photos on the web, but it relies on lossy compression. If you need to prepare an image for high-quality printing, publication, or archiving, converting it to TIFF (Tagged Image File Format) is an excellent choice. TIFF preserves image layers and metadata, making it the industry standard for print design.</p>\n      <p>Using standard web canvas and client-side encoding libraries, our tool runs 100% offline inside your web browser. Your private file contents are never exposed or transferred.</p>",
+      "faqs": [
+        {
+          "q": "Why convert JPG to TIFF?",
+          "a": "Converting to TIFF is useful if you are importing photos into software that requires TIFF format (like certain publishing tools) or if you want to store the image in an uncompressed format for future edits."
+        },
+        {
+          "q": "Does converting JPG to TIFF restore lost quality?",
+          "a": "No. Since JPG compression is lossy and has already discarded some data, converting to TIFF cannot restore that quality. However, it prevents further loss during subsequent saves."
+        },
+        {
+          "q": "Is there a file size limit?",
+          "a": "No. Since conversion is processed entirely on your local device within the browser, there are no file size limits or server restrictions."
+        }
+      ]
+    },
+    "resize-image": {
+      "title": "Bulk Image Resizer Online | Fast, Free & Private",
+      "desc": "Instantly resize images for social media, websites, or custom dimensions. Free bulk image resizer that runs 100% locally in your browser.",
+      "keywords": "image converter, batch image processing, convert webp to jpg, convert heic to jpg, image to png, secure image conversion, free browser image tool",
+      "h1": "Bulk Image Resizer — Resize Photos Online Free",
+      "sub": "",
+      "dz_h2": "Drop images here",
+      "dz_p": "Supports formats including JPG, PNG, WEBP, HEIC, SVG",
+      "btn_local": "Device",
+      "cta": "Convert Images",
+      "dl_cta": "Download",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "To JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "To PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "To WEBP"
+        }
+      ],
+      "article_html": "<h2>Fast &amp; Secure Batch Image Conversion</h2>\n      <p>Welcome to the ultimate <strong>free image converter online</strong>. In today's digital landscape, optimizing your images is crucial for website performance, storage efficiency, and quality retention. Whether you're a web developer looking to convert heavy JPGs into next-generation WebP files, a photographer adjusting RAW or HEIC files to standard JPEGs, or simply someone trying to reduce file sizes, our tool provides unparalleled speed and precision.</p>\n      <p>Unlike other cloud-based services that force you to wait in line, put you behind paywalls, or secretly compress your photos, our advanced converter uses HTML5 client-side technology. This means your files are processed directly on your computer or mobile device. Not a single byte of your data is transmitted over the internet or saved to external servers. It is the perfect solution for handling sensitive documents, private family photos, or proprietary corporate assets.</p>\n      <p>Experience blazing fast, absolutely private, and unmetered batch conversion. We support everything from PNG, JPG, and WEBP, to specialized formats like HEIC. Simply drag and drop your files into our converter, choose your desired output, and instantly download the optimized results in seconds.</p>",
+      "faqs": [
+        {
+          "q": "Is this online image converter completely free?",
+          "a": "Yes, our image converter is 100% free with no file size limits, no daily caps, and no watermarks."
+        },
+        {
+          "q": "Are my images secure?",
+          "a": "Absolutely. Our app works completely in your browser (client-side). Your images are never uploaded or stored on any server, ensuring total privacy."
+        },
+        {
+          "q": "What image formats are supported?",
+          "a": "We support a wide variety of formats including JPG, PNG, WEBP, and HEIC, allowing you to convert freely between them."
+        }
+      ]
+    },
+    "crop-image": {
+      "title": "Crop Image Online Free – Aspect Ratios | Image Lab Converter",
+      "desc": "Crop images online for free without uploading files. Crop to 1:1 square, 16:9 widescreen, 9:16 story, and custom proportions with 100% client-side privacy.",
+      "keywords": "",
+      "h1": "Crop Image Online Free",
+      "sub": "",
+      "dz_h2": "Drop image to crop",
+      "dz_p": "Supports all major raster and vector image formats",
+      "btn_local": "Device",
+      "cta": "Crop & Save Image",
+      "dl_cta": "Download Cropped Image",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "To JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "To PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "To WEBP"
+        }
+      ],
+      "article_html": "<h2>How to Crop Images Online With Precision</h2>\n      <p>Easily crop photos and graphics to standard social media aspect ratios (1:1 square for Instagram, 16:9 for YouTube thumbnails, 9:16 for TikTok and Reels) entirely inside your browser.</p>",
+      "faqs": [
+        {
+          "q": "What aspect ratios are supported?",
+          "a": "We support 1:1 Square, 16:9 Widescreen, 4:3 Standard, 9:16 Vertical Story, 3:2 DSLR, and custom manual pixel cropping."
+        },
+        {
+          "q": "Is cropping lossy?",
+          "a": "Our tool extracts exact pixel data from your source file without intermediate compression degradation."
+        }
+      ]
+    },
+    "watermark-image": {
+      "title": "Batch Add Watermark to Photos | Free Offline Image Watermark Tool",
+      "desc": "Securely add text watermarks or logo overlays to hundreds of photos at once. Runs entirely offline in your browser for absolute privacy.",
+      "keywords": "image converter, batch image processing, convert webp to jpg, convert heic to jpg, image to png, secure image conversion, free browser image tool",
+      "h1": "Add Watermark to Photos — Free Batch Watermark Tool",
+      "sub": "",
+      "dz_h2": "Drop images here",
+      "dz_p": "Supports formats including JPG, PNG, WEBP, HEIC, SVG",
+      "btn_local": "Device",
+      "cta": "Convert Images",
+      "dl_cta": "Download",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "To JPG"
+        },
+        {
+          "target": "image/png",
+          "text": "To PNG"
+        },
+        {
+          "target": "image/webp",
+          "text": "To WEBP"
+        }
+      ],
+      "article_html": "<h2>Fast &amp; Secure Batch Image Conversion</h2>\n      <p>Welcome to the ultimate <strong>free image converter online</strong>. In today's digital landscape, optimizing your images is crucial for website performance, storage efficiency, and quality retention. Whether you're a web developer looking to convert heavy JPGs into next-generation WebP files, a photographer adjusting RAW or HEIC files to standard JPEGs, or simply someone trying to reduce file sizes, our tool provides unparalleled speed and precision.</p>\n      <p>Unlike other cloud-based services that force you to wait in line, put you behind paywalls, or secretly compress your photos, our advanced converter uses HTML5 client-side technology. This means your files are processed directly on your computer or mobile device. Not a single byte of your data is transmitted over the internet or saved to external servers. It is the perfect solution for handling sensitive documents, private family photos, or proprietary corporate assets.</p>\n      <p>Experience blazing fast, absolutely private, and unmetered batch conversion. We support everything from PNG, JPG, and WEBP, to specialized formats like HEIC. Simply drag and drop your files into our converter, choose your desired output, and instantly download the optimized results in seconds.</p>",
+      "faqs": [
+        {
+          "q": "Is this online image converter completely free?",
+          "a": "Yes, our image converter is 100% free with no file size limits, no daily caps, and no watermarks."
+        },
+        {
+          "q": "Are my images secure?",
+          "a": "Absolutely. Our app works completely in your browser (client-side). Your images are never uploaded or stored on any server, ensuring total privacy."
+        },
+        {
+          "q": "What image formats are supported?",
+          "a": "We support a wide variety of formats including JPG, PNG, WEBP, and HEIC, allowing you to convert freely between them."
+        }
+      ]
+    },
+    "photo-to-black-and-white": {
+      "title": "Convert Photo to Black and White | Free Online Image Filter",
+      "desc": "Convert any photo to black and white instantly. Free, secure, 100% client-side grayscale filter — your images never leave your device.",
+      "keywords": "photo to black and white, grayscale filter, black white converter, image desaturate, free online photo filter",
+      "h1": "Convert Photo to Black & White",
+      "sub": "",
+      "dz_h2": "Drop images here",
+      "dz_p": "Supports formats including JPG, PNG, WEBP, HEIC, SVG",
+      "btn_local": "Device",
+      "cta": "Convert to Black & White",
+      "dl_cta": "Download",
+      "tabs": [
+        {
+          "target": "image/jpeg",
+          "text": "Black & White Filter"
+        }
+      ],
+      "article_html": "<h2>How to Convert Photos to Black &amp; White Online</h2>\n      <p>Transform any color photo into a stunning black and white image with our free online grayscale filter. Whether you're creating dramatic portraits, vintage-style photography, or artistic social media posts, our tool converts your images instantly.</p>\n      <h3>Why use a black &amp; white filter?</h3>\n      <p>Black and white photography strips away color distractions and draws the viewer's attention to composition, texture, light, and shadow. It's a timeless technique used by professional photographers to add drama and emotion to their work. Our tool applies a precise grayscale conversion algorithm that preserves tonal detail across the entire luminance range.</p>\n      <h3>Is this tool safe to use?</h3>\n      <p>Yes. Many online photo editors force you to upload your personal photos to their servers. This tool runs <strong>100% inside your browser</strong> using HTML5 Canvas technology. Your image data never leaves your device, guaranteeing absolute privacy. This is particularly important for personal photographs and sensitive images.</p>\n      <p>Need to further optimize your black and white images? Try our <a href=\"/compress-image\">Compress Image</a> tool to reduce file size while maintaining visual quality.</p>",
+      "faqs": [
+        {
+          "q": "How does the black and white filter work?",
+          "a": "Our tool applies a grayscale filter using the HTML5 Canvas API. It desaturates all color channels, converting each pixel to its luminance equivalent — all processing happens right in your browser."
+        },
+        {
+          "q": "What image formats are supported?",
+          "a": "You can convert JPG, PNG, WebP, HEIC, and SVG images to black and white. The output is saved as a high-quality JPEG file."
+        },
+        {
+          "q": "Is my data secure?",
+          "a": "Absolutely. This tool runs entirely in your browser. We never upload your images to our servers, keeping your data completely private."
+        }
+      ]
+    },
+    "jpg-to-pdf": {
+      "title": "Convert JPG to PDF Offline | Secure Image to Document Converter",
+      "desc": "Merge multiple JPG or PNG images into a single PDF document. 100% free, private, and client-side processing.",
+      "keywords": "image converter, batch image processing, convert webp to jpg, convert heic to jpg, image to png, secure image conversion, free browser image tool",
+      "h1": "Convert JPG to PDF — Free Offline Document Compiler",
+      "sub": "",
+      "dz_h2": "Drop images here",
+      "dz_p": "Supports formats including JPG, PNG, WEBP, HEIC, SVG",
+      "btn_local": "Device",
+      "cta": "Convert Images",
+      "dl_cta": "Download",
+      "tabs": [
+        {
+          "target": "application/pdf",
+          "text": "Converting to PDF"
+        }
+      ],
+      "article_html": "<h2>Fast &amp; Secure Batch Image Conversion</h2>\n      <p>Welcome to the ultimate <strong>free image converter online</strong>. In today's digital landscape, optimizing your images is crucial for website performance, storage efficiency, and quality retention. Whether you're a web developer looking to convert heavy JPGs into next-generation WebP files, a photographer adjusting RAW or HEIC files to standard JPEGs, or simply someone trying to reduce file sizes, our tool provides unparalleled speed and precision.</p>\n      <p>Unlike other cloud-based services that force you to wait in line, put you behind paywalls, or secretly compress your photos, our advanced converter uses HTML5 client-side technology. This means your files are processed directly on your computer or mobile device. Not a single byte of your data is transmitted over the internet or saved to external servers. It is the perfect solution for handling sensitive documents, private family photos, or proprietary corporate assets.</p>\n      <p>Experience blazing fast, absolutely private, and unmetered batch conversion. We support everything from PNG, JPG, and WEBP, to specialized formats like HEIC. Simply drag and drop your files into our converter, choose your desired output, and instantly download the optimized results in seconds.</p>",
+      "faqs": [
+        {
+          "q": "Is this online image converter completely free?",
+          "a": "Yes, our image converter is 100% free with no file size limits, no daily caps, and no watermarks."
+        },
+        {
+          "q": "Are my images secure?",
+          "a": "Absolutely. Our app works completely in your browser (client-side). Your images are never uploaded or stored on any server, ensuring total privacy."
+        },
+        {
+          "q": "What image formats are supported?",
+          "a": "We support a wide variety of formats including JPG, PNG, WEBP, and HEIC, allowing you to convert freely between them."
+        }
+      ]
+    },
+    "compress-image": {
+      "title": "Best Free Image Compressor | Reduce Image File Size to 50KB/100KB",
+      "desc": "Reduce image file sizes instantly without quality loss. Bulk compress JPG, PNG, and WebP to 50KB, 100KB, or custom sizes right in your browser.",
+      "keywords": "",
+      "h1": "Best Free Bulk Image Compressor Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Free Online Image Size Reducer</h2>\n      <p>Large, bloated photos drastically slow down websites, consume mobile storage, and cause uploads to fail. Our powerful <strong>image compressor</strong> serves as your ultimate <strong>online image size reducer</strong>, giving you a fast, secure way to <strong>reduce image size</strong> directly in your browser. Whether you need a quick <strong>photo size reducer</strong> for social media or a reliable <strong>file size reducer</strong> for professional web design, our tool effortlessly shrinks your JPG, PNG, WEBP, and HEIC files without losing visible quality.</p>\n      <h3>The Ultimate Image MB Reducer</h3>\n      <p>Stop struggling with massive multi-megabyte files. This tool acts as an intelligent <strong>image mb reducer</strong>, converting huge high-resolution photos into lightweight KB-sized files. By using smart lossy algorithms and automatically stripping unnecessary EXIF metadata, we aggressively <strong>compress image</strong> payloads by up to 80%. The result is a web-ready image that looks identical but weighs a fraction of its original size.</p>\n      <h3>How to Compress and Resize Images to Specific Sizes</h3>\n      <p>Many online forms and portals strictly limit image uploads. Our application features a targeted target-size compressor. Simply click on a preset (like \"Under 50KB\" or \"Under 100KB\") or enter a custom value in MB or KB. When you <strong>compress image</strong> files using our custom size feature, the engine will iteratively optimize the format and intelligently <strong>resize image</strong> dimensions until it successfully fits within your required threshold.</p>\n      <h3>Fast, 100% Private, and Client-Side</h3>\n      <p>We believe in absolute data privacy. Unlike traditional cloud compressors that force you to upload sensitive personal photos to a remote server, our application leverages HTML5 APIs to compress files entirely locally on your own device. Your data never touches the internet. This ensures a 100% secure workflow that operates instantly, completely eliminating network latency.</p>",
+      "faqs": [
+        {
+          "q": "Does an online image size reducer ruin the quality?",
+          "a": "Our image compressor uses smart lossy compression to aggressively reduce file sizes by up to 80% while keeping visual differences nearly imperceptible to the human eye."
+        },
+        {
+          "q": "Are my photos uploaded to a server when I reduce image size?",
+          "a": "No. All compression happens directly on your device inside your web browser. No files are ever uploaded or stored on an external server, ensuring absolute privacy."
+        },
+        {
+          "q": "Is there a limit to how many files I can run through the file size reducer?",
+          "a": "Because the processing is done locally, our bulk image compressor has no artificial usage limits, no daily caps, and no paywalls. Compress as many images as you need for free."
+        },
+        {
+          "q": "Can I use this photo size reducer to hit exactly 50KB or 100KB?",
+          "a": "Yes, our tool features a Target File Size setting. Simply select 'Under 50KB' or 'Under 100KB', and the engine will iteratively adjust the quality to strictly meet your target threshold."
+        },
+        {
+          "q": "Do you support PDF size reduction?",
+          "a": "This specific tool is an image and photo size reducer for JPG, PNG, WebP, and HEIC formats. If you need to manipulate PDFs, you can use our <a href=\"/jpg-to-pdf\">JPG to PDF</a> converter or related PDF reducer tools."
+        }
+      ]
+    },
+    "compress-image-to-10kb": {
+      "title": "Compress Image to 10KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce image size to under 10KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 10KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress Images to 10KB for Digital Signatures &amp; Thumbprints</h2>\n      <p>Online exam and banking portals frequently enforce a strict <strong>10KB maximum file size</strong> for scanned signatures, left-thumb impressions, and micro-avatars. Standard smartphone photos are 2–5 MB, which causes instant upload rejections. ImgLab Converter shrinks your image directly in the browser to fit cleanly under 10KB.</p>\n      <h2>Best Dimensions for 10KB Signature Uploads</h2>\n      <p>Because 10KB leaves very little byte budget, cropping tightly around your signature on plain white paper is essential. For portals like SSC, IBPS, and university admissions, keeping dimensions around <strong>140×60 px to 280×120 px</strong> ensures crisp, legible strokes without heavy JPEG artifacts.</p>\n      <h2>Why Local Processing Matters for Signatures</h2>\n      <p>Your handwritten signature and thumbprint are sensitive biometric and identity assets. Unlike cloud compressors that upload your files to third-party servers, our HTML5 Canvas engine processes everything on your device—zero uploads, zero retention.</p>",
+      "faqs": [
+        {
+          "q": "How do I compress a signature photo to under 10KB?",
+          "a": "Crop tightly around your signature first, then drop the file here. Our compressor automatically tunes JPEG/WebP quality and scales dimensions if needed to stay under 10KB."
+        },
+        {
+          "q": "Why does my 10KB image look blurry?",
+          "a": "If the original image is very large (e.g., 4000×3000 px), fitting it into 10KB requires heavy downscaling. Cropping out empty margins before compressing keeps the signature sharp."
+        },
+        {
+          "q": "Is it safe to compress my signature and ID here?",
+          "a": "Yes. 100% of the processing happens locally inside your browser—nothing is ever transmitted to a server."
+        }
+      ]
+    },
+    "compress-image-to-20kb": {
+      "title": "Compress Image to 20KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce image size to under 20KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 20KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress Photos &amp; Signatures to 20KB for Exam Portals</h2>\n      <p>Many competitive examination and scholarship portals (such as SSC CGL, RRB, NEET, and state PSC forms) cap signature or secondary ID uploads at <strong>20KB</strong>. Our client-side compressor hits the 20KB ceiling automatically without requiring Photoshop or desktop software.</p>\n      <h2>Balancing Clarity and File Size at 20KB</h2>\n      <p>At 20KB, a small portrait (around <strong>200×230 px</strong>) or a cropped signature retains clean contrast and readable details. Our binary-search quality optimizer finds the highest possible visual quality that still fits under 20KB.</p>\n      <h2>Offline &amp; Instant on Mobile or Desktop</h2>\n      <p>Whether you are applying from a cybercafé, laptop, or phone, batch-compress multiple documents at once and download them immediately without waiting in server queues.</p>",
+      "faqs": [
+        {
+          "q": "What dimensions work best for a 20KB photo?",
+          "a": "A width of 200–300 px (such as 200×230 px for passport thumbnails) works best at 20KB while keeping facial features clear."
+        },
+        {
+          "q": "Can I compress multiple 20KB files at once?",
+          "a": "Yes. Drop all your signatures and thumbnails together and download them in a single ZIP archive."
+        },
+        {
+          "q": "Does this tool strip camera metadata?",
+          "a": "Yes. Exporting via HTML5 Canvas automatically removes bulky EXIF/GPS metadata, freeing extra bytes for image detail."
+        }
+      ]
+    },
+    "compress-image-to-30kb": {
+      "title": "Compress Image to 30KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce image size to under 30KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 30KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Shrink Images to 30KB for Admit Cards &amp; Registration Forms</h2>\n      <p>A <strong>30KB file size limit</strong> is common for admit card photographs, college admission portals, and HR onboarding forms. ImgLab Converter reduces multi-megabyte camera photos down to under 30KB in seconds right in your browser.</p>\n      <h2>Tips for Clean 30KB Portrait Photos</h2>\n      <p>Use a plain light-colored background and even lighting—busy backgrounds waste bytes on texture. If you need to trim margins first, use our <a href=\"/crop-image\">Crop Image</a> tool before compressing to 30KB.</p>\n      <h2>Zero Watermarks &amp; Unlimited Free Runs</h2>\n      <p>There are no daily limits, account signups, or watermarks. Process as many application photos as you need with full privacy.</p>",
+      "faqs": [
+        {
+          "q": "Is 30KB enough for a clear passport-style photo?",
+          "a": "Yes. At standard web dimensions (e.g., 250×320 px to 350×450 px), 30KB produces a clean, portal-ready JPEG."
+        },
+        {
+          "q": "What if my original file is HEIC from an iPhone?",
+          "a": "Drop your .heic photo directly—our built-in decoder converts it to JPG and compresses it under 30KB automatically."
+        },
+        {
+          "q": "Are my photos stored anywhere?",
+          "a": "No. Everything runs locally in your browser memory and is cleared as soon as you close the tab."
+        }
+      ]
+    },
+    "compress-image-to-50kb": {
+      "title": "Compress Image to 50KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce image size to under 50KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 50KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress Passport &amp; Visa Photos Under 50KB</h2>\n      <p>Government visa portals, PAN/Aadhaar updates, and university applications frequently specify a <strong>20KB to 50KB</strong> photo limit. Our 50KB compressor optimizes your portrait locally so it passes strict portal validators on the first try.</p>\n      <h2>Ideal for Official IDs &amp; Profile Avatars</h2>\n      <p>At 50KB, photos maintain natural skin tones and sharp edges at dimensions up to <strong>450×600 px</strong>. It is also ideal for lightweight Slack, Discord, and CRM profile avatars.</p>\n      <h2>Private Client-Side Optimization</h2>\n      <p>Never upload passport scans or personal IDs to unknown cloud servers. ImgLab Converter keeps every pixel on your own machine.</p>",
+      "faqs": [
+        {
+          "q": "How do I compress a passport photo to 50KB?",
+          "a": "Select or drop your photo above and click Compress Images. The tool targets just under 50KB while maximizing visual quality."
+        },
+        {
+          "q": "Will compressing to 50KB change my aspect ratio?",
+          "a": "No. Your original aspect ratio is always preserved."
+        },
+        {
+          "q": "Can I preview the quality before downloading?",
+          "a": "Yes—for single images, an interactive Before/After comparison slider appears right above the Download button."
+        }
+      ]
+    },
+    "compress-image-to-100kb": {
+      "title": "Compress Any Image to 100KB (JPG, PNG, WebP, HEIC)",
+      "desc": "Instantly compress and reduce image size to under 100KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 100KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress Images to 100KB for Portals &amp; Faster Websites</h2>\n      <p><strong>100KB</strong> is the gold-standard threshold for both strict online application portals (UPSC, DMV, visa forms) and high-speed web pages. Keeping hero thumbnails and content images under 100KB dramatically improves Largest Contentful Paint (LCP) and Core Web Vitals.</p>\n      <h2>Smart Binary-Search Quality Tuning</h2>\n      <p>Instead of blindly applying a fixed quality percentage, our engine runs a fast binary search across quality levels to pack maximum detail into just under 100KB.</p>\n      <h2>Batch Processing with One-Click ZIP</h2>\n      <p>Optimizing a whole folder of blog or portal images? Drop them all at once and download a single organized ZIP archive.</p>\n      <h3>Choose the Right Format Guide</h3>\n      <p>This all-in-one tool accepts <strong>JPG, PNG, WebP, and HEIC</strong> and automatically targets under 100KB. Working with a specific file type? See our dedicated guides for <a href=\"/compress-jpg-to-100kb\">compressing JPG photos to 100KB</a>, <a href=\"/compress-png-to-100kb\">compressing PNG graphics to 100KB</a>, or <a href=\"/compress-image-to-50kb\">smaller 50KB uploads</a>.</p>",
+      "faqs": [
+        {
+          "q": "Why is 100KB recommended for web images?",
+          "a": "Images under 100KB load quickly even on 3G/4G mobile connections, helping pages pass Google Core Web Vitals."
+        },
+        {
+          "q": "What formats can I upload?",
+          "a": "You can upload JPG, PNG, WebP, AVIF, HEIC (iPhone), SVG, and TIFF files."
+        },
+        {
+          "q": "Do I need to install any software?",
+          "a": "No—ImgLab Converter works 100% in your browser on Windows, Mac, Linux, iOS, and Android."
+        }
+      ]
+    },
+    "compress-image-to-200kb": {
+      "title": "Compress Image to 200KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce image size to under 200KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 200KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress Product &amp; Blog Photos Under 200KB</h2>\n      <p>E-commerce platforms like <strong>Shopify, WooCommerce, Etsy, and Amazon</strong> perform best when product gallery images are under <strong>200KB</strong>. At 200KB, high-resolution product shots stay crisp on Retina displays without slowing down checkout pages.</p>\n      <h2>Boost Store Speed &amp; Mobile Conversion</h2>\n      <p>Heavy 3 MB product photos stall mobile shoppers. Batch-compressing your catalog to 200KB cuts page weight by over 90% while keeping textures, labels, and stitching sharp.</p>\n      <h2>Safe for Proprietary Product Assets</h2>\n      <p>Pre-launch product photos stay completely confidential because zero files are uploaded to external servers.</p>",
+      "faqs": [
+        {
+          "q": "Is 200KB good for Shopify and WooCommerce product photos?",
+          "a": "Yes. 200KB is the sweet spot for 1000–1600 px e-commerce product images, balancing sharp zoom detail with fast mobile loading."
+        },
+        {
+          "q": "Can I compress multiple product photos together?",
+          "a": "Yes—drop your entire product batch and download all compressed images in one ZIP file."
+        },
+        {
+          "q": "Does it preserve transparent backgrounds?",
+          "a": "Yes, if you upload a PNG, the output remains PNG with transparency preserved."
+        }
+      ]
+    },
+    "compress-image-to-500kb": {
+      "title": "Compress Image to 500KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce image size to under 500KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress Image to 500KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress High-Res Photos Under 500KB for Email &amp; Real Estate</h2>\n      <p>Need to send high-resolution photos via <strong>Gmail or Outlook</strong>, upload property listings to <strong>MLS / Zillow</strong>, or submit portfolio decks with a <strong>500KB per-image cap</strong>? Our 500KB optimizer shrinks multi-megabyte DSLR and iPhone photos while preserving rich detail.</p>\n      <h2>Print-Ready Clarity at a Fraction of the Size</h2>\n      <p>A 500KB budget easily accommodates full-HD and 2K photography with minimal visible compression, making it ideal for client proofs, newsletters, and documentation.</p>\n      <h2>Unlimited Batch Compression</h2>\n      <p>Process dozens of photos in parallel directly in your browser with no file count caps or paywalls.</p>",
+      "faqs": [
+        {
+          "q": "How much smaller will a 5 MB photo be at 500KB?",
+          "a": "That is a 90% size reduction—allowing you to attach 10× more photos to a single email without hitting attachment limits."
+        },
+        {
+          "q": "Will 500KB compression ruin my high-resolution photo?",
+          "a": "No. At 500KB, most 1920px–2560px photos retain virtually indistinguishable visual quality."
+        },
+        {
+          "q": "Can I also resize dimensions before compressing?",
+          "a": "Yes—use our Resize Image tool if you want exact pixel dimensions alongside file size optimization."
+        }
+      ]
+    },
+    "compress-jpg-to-100kb": {
+      "title": "Compress JPG Photo to 100KB — Fast Local Reducer",
+      "desc": "Instantly compress and reduce jpg size to under 100KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress JPG to 100KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress JPG to 100KB Without Blocky Artifacts</h2>\n      <p>Standard <strong>.jpg</strong> photos from smartphones and DSLRs often range from 2 MB to 12 MB due to high pixel counts and embedded EXIF camera data. This dedicated JPG compressor trims metadata and tunes JPEG quantization to bring every file cleanly under <strong>100KB</strong>.</p>\n      <h2>How Our JPG Binary Search Works</h2>\n      <p>Rather than guessing a single compression ratio, our engine tests up to 6 quality steps between 1% and 90% to find the highest quality that stays under 100KB—only scaling dimensions if even minimum quality exceeds 100KB.</p>\n      <h2>100% Private Local JPEG Engine</h2>\n      <p>Every conversion happens inside your browser's HTML5 Canvas. Personal photos and scanned documents never leave your device.</p>\n      <h3>Best Dimensions for 100KB JPG Photos</h3>\n      <p>For crisp passport scans, profile avatars, and product photos under 100KB, aiming for <strong>600×600 to 1200×900 pixels</strong> prevents heavy blocky artifacts. Our engine adjusts JPEG quality first and only scales dimensions down when strictly required to stay beneath 100KB. Looking specifically for <code>.jpeg</code> extension compatibility tips? Check our <a href=\"/compress-jpeg-to-100kb\">.jpeg to 100KB guide</a>.</p>",
+      "faqs": [
+        {
+          "q": "How do I compress a JPG file to 100KB?",
+          "a": "Drop your .jpg files above and click Compress Images. The tool automatically finds the optimal quality setting under 100KB."
+        },
+        {
+          "q": "Does compressing a JPG strip GPS location data?",
+          "a": "Yes. Re-encoding through Canvas removes EXIF tags including GPS coordinates and camera serial numbers."
+        },
+        {
+          "q": "Can I compare the compressed JPG to the original?",
+          "a": "Yes—single-image runs display an interactive Before/After slider."
+        }
+      ]
+    },
+    "compress-jpeg-to-100kb": {
+      "title": "Compress .JPEG File to 100KB (Portal & Email Ready)",
+      "desc": "Instantly compress and reduce jpeg size to under 100KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress .JPEG to 100KB",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress JPEG Scans &amp; Photos to 100KB Online</h2>\n      <p>Many document scanners, older cameras, and web portals specifically reference the <strong>.jpeg</strong> extension and enforce a strict <strong>100KB</strong> upload ceiling. This page compresses bloated `.jpeg` files locally so they upload cleanly to visa, banking, and HR portals.</p>\n      <h2>Optimized for Scanned Documents &amp; IDs</h2>\n      <p>Scanned certificates, tax forms, and IDs in `.jpeg` format often balloon past 1 MB. Our compressor reduces them below 100KB while keeping text, stamps, and barcodes readable.</p>\n      <h2>Zero Server Uploads</h2>\n      <p>Sensitive `.jpeg` scans never leave your computer or phone—all compression is performed 100% client-side.</p>\n      <h3>.JPG vs .JPEG — Does the Extension Matter?</h3>\n      <p>Technically, <code>.jpg</code> and <code>.jpeg</code> use the exact same JPEG image encoding. However, certain university portals, email workflows, and camera imports specifically request a <strong>.jpeg</strong> file under 100KB. Use this dedicated page when handling iOS/Android camera exports, email attachments, or strict portal validators, or jump to our <a href=\"/compress-image-to-100kb\">all-format 100KB compressor</a> for PNG and WebP files.</p>",
+      "faqs": [
+        {
+          "q": "Is there a difference between JPG and JPEG compression?",
+          "a": "No—JPG and JPEG are identical formats; only the file extension differs. Both use the same high-efficiency compression here."
+        },
+        {
+          "q": "Can I compress multiple JPEG scans at once?",
+          "a": "Yes, batch upload as many `.jpeg` files as needed and download them together in a ZIP archive."
+        },
+        {
+          "q": "Does it work offline?",
+          "a": "Yes. Once the page is loaded, the Progressive Web App works even without an internet connection."
+        }
+      ]
+    },
+    "compress-png-to-100kb": {
+      "title": "Compress PNG to 100KB Online Free | No Upload Required",
+      "desc": "Instantly compress and reduce png size to under 100KB. Perfect for signatures, forms, and passport photos. 100% private and offline.",
+      "keywords": "",
+      "h1": "Compress PNG to 100KB Online",
+      "sub": "",
+      "dz_h2": "Drop bloated images here",
+      "dz_p": "",
+      "btn_local": "Select Files",
+      "cta": "Compress Images",
+      "dl_cta": "Download Compressed",
+      "tabs": [],
+      "article_html": "<h2>Compress PNG Graphics &amp; Screenshots Under 100KB</h2>\n      <p>Because <strong>PNG</strong> is a lossless format, screenshots, UI mockups, and transparent logos can easily exceed 500KB–2 MB. This dedicated PNG compressor shrinks `.png` files under <strong>100KB</strong> while preserving transparency and clean edges.</p>\n      <h2>When to Keep PNG vs. Convert to JPG/WebP</h2>\n      <p>Keep PNG for transparent logos, diagrams, and crisp UI text. For photographs with millions of colors, converting to <a href=\"/png-to-jpg\">JPG</a> or <a href=\"/png-to-webp\">WebP</a> achieves much smaller file sizes at full resolution.</p>\n      <h2>100% Client-Side PNG Optimization</h2>\n      <p>Compress proprietary app screenshots, brand logos, and digital signatures locally with zero server uploads.</p>",
+      "faqs": [
+        {
+          "q": "How does PNG compression under 100KB work?",
+          "a": "Since PNG is lossless, our engine progressively scales dimensions when needed so the resulting PNG fits strictly under 100KB while keeping alpha transparency."
+        },
+        {
+          "q": "Will transparent backgrounds stay transparent?",
+          "a": "Yes. Your PNG alpha channel is preserved throughout compression."
+        },
+        {
+          "q": "What if I need a photo under 100KB without shrinking dimensions?",
+          "a": "For photographic PNGs without transparency, use our PNG to JPG converter or Compress JPG to 100KB tool for much smaller sizes at full dimensions."
+        }
+      ]
+    }
+  },
+  "og_image_alt": "Image Lab Converter — Free Private Client-Side Image Converter"
+}
