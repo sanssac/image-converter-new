@@ -14,7 +14,6 @@ const ASSETS_TO_CACHE = [
   '/assets/js/modules/sticky-header.js?v=20261219',
   '/assets/js/modules/accordion.js?v=20261219',
   '/assets/js/modules/i18n.js?v=20261219',
-  '/assets/js/modules/consent.js?v=20261219',
   '/assets/js/modules/vendor-loader.js?v=20261219',
   '/assets/js/modules/converter.js?v=20261219',
   '/assets/js/modules/search.js?v=20261219',

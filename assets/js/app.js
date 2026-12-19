@@ -1,6 +1,5 @@
 import { initStickyHeader } from './modules/sticky-header.js?v=20261219';
 import { initAccordions } from './modules/accordion.js?v=20261219';
-import { initConsent } from './modules/consent.js?v=20261219';
 import { initConverter } from './modules/converter.js?v=20261219';
 import { initSearch } from './modules/search.js?v=20261219';
 import { getLang, i18nStrings } from './modules/i18n.js?v=20261219';
@@ -58,7 +57,6 @@ function initApp() {
   if (document.body) document.body.dataset.theme = 'dark';
 
   // Initialize core modular features
-  initConsent();
   initStickyHeader();
   initAccordions();
   initConverter();
